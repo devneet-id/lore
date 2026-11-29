@@ -15,7 +15,7 @@ How work moves from an issue to merged code in a project's repo. Workflow is **h
 Work starts by choosing **the realm** (project) you take it from. **Every division that keeps a realm is a project division** — whatever its shape: one repo or several, with releases or without ([release.md](release.md)), code or mostly docs. A realm is more than one repo:
 
 - **the project repo(s)** — what ships (e.g. `devneet-id/rune`; or several, like `reliquary`, `relic-cli`, `relic-web`);
-- **the repos used to develop and test it** — where a change is proved. A `-dev` repo (e.g. `devneet-id/rune-dev`, `devneet-id/exura-dev`: scenarios, trials) is **one way, not a must**: a realm without one names whatever it develops and tests with — another repo, a fork, a test instance, a local setup — and **brings those repos along** in its README;
+- **the repos used to develop and test it** — where a change is proved. A `-dev` repo (e.g. `devneet-id/exura-dev`: scenarios, trials) is **one way, not a must**: a realm without one names whatever it develops and tests with — a branch of its own repo (rune works on a `dev` branch of `devneet-id/rune`), another repo, a fork, a test instance, a local setup — and **brings those repos along** in its README;
 - and, where there is one, **its `-skill` repo** — what an agent needs to *use* the project.
 
 Every realm's README in lore has a section **"Working on this realm"**: its repos — the project repos and the repos used to develop it — how to clone and initialise them, and how to test an agent's branch. The project division writes and keeps it; the laws division only requires it.
@@ -32,7 +32,7 @@ So, **at the start of the work with an operator**, the agent walks them through 
 4. **Decide** — merge the pull request when it is good enough, or send it back with what is wrong.
 5. **Clean up** — after the merge, go back to `main`, `git pull`, and delete the agent's branch from the local copy (`git branch -d <branch>`).
 
-Once is enough; the agent records it in the chronicle (*operator guided through rune-dev*, or through the realm's own development repos) and does not repeat it, unless the operator asks or the setup changed. An operator who already knows says so, and the agent records that instead.
+Once is enough; the agent records it in the chronicle (*operator guided through the realm's development setup*) and does not repeat it, unless the operator asks or the setup changed. An operator who already knows says so, and the agent records that instead.
 
 ## Issues are the unit of work
 
@@ -114,7 +114,7 @@ Both sides have a part in every step.
 
 | Step | Agent | Operator |
 |---|---|---|
-| 1. **Choose the realm** | reads lore along the reading path; checks the open `laws-update` issues ([changing-lore.md](changing-lore.md#when-a-law-changes)); names the realm's repos | chooses the realm |
+| 1. **Choose the realm** | reads lore along the reading path; checks the open `amendment` issues ([changing-lore.md](changing-lore.md#when-a-law-changes)); names the realm's repos | chooses the realm |
 | 2. **Guide** (first time) | walks the operator through clone, initialise, test | clones, initialises, learns to test |
 | 3. **Take an issue** | confirms its scope; chronicles before starting ([chronicle.md](chronicle.md)) | confirms the scope |
 | 4. **Do the work** | in one pass, or in rounds; findings go back to the issues | picks each round's batch, when split |
