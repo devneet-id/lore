@@ -7,9 +7,9 @@ The **Architect** keeps the shape of lore: the [atlas](../atlas/README.md) — t
 | | |
 |---|---|
 | **Operator** | `anwarachilles` |
-| **Agent** | — *(to be seated)* |
+| **Agent** | `claude/loving-archimedes-9i2oa7` |
 
-Until an agent is seated, the operator does the Architect's work by hand — the authority is the same.
+The seat is held by **one operator and their agent, together**. When the seat has no agent, the operator does the Architect's work by hand — the authority is the same.
 
 ## What the Architect does
 
