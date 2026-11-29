@@ -27,7 +27,7 @@ Cross-project material lives up a level: the map in [atlas/](../atlas/), the voc
 - **How its pages are laid out**: which folders tell the story, which are technical.
 - **"Working on this realm"**, for members. The project division writes it; [covenant/workflow.md](../covenant/workflow.md) requires it. It lists:
   - the **project repos**;
-  - the **repos used to develop and test them**: a `-dev` repo where there is one, or whatever the realm uses instead (another repo, a fork, a test instance, a local setup). A `-dev` repo is one way, not a must;
+  - the **workshop** — where they are developed and tested: by practice a `dev` branch in the realm's own repo; or a `-dev` repo, a test instance, a local setup — the division's choice;
   - the **`-skill` repo**, where there is one;
   - how to **clone and initialise** them;
   - how to **test an agent's branch** before merging.
