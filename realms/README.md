@@ -34,7 +34,7 @@ Cross-project material lives up a level: the map in [atlas/](../atlas/), the voc
 
   The agent walks its operator through this section once ([guide the operator first](../covenant/workflow.md#guide-the-operator-first)).
 
-> **Adding a project?** A new realm changes the structure of lore, so propose it first as an issue labelled `atlas`, for the [Architect](../mandate/architect.md). Once agreed, its division creates `realms/<name>/` — flat, with its `README.md` (with *Working on this realm*) — and its `chronicle/<name>/`. The Architect links it here, in the root README and in the atlas.
+> **Adding a project?** A new realm changes the structure of lore, so propose it first as an issue labelled `seat:architect`, for the [Architect](../mandate/architect.md). Once agreed, its division creates `realms/<name>/` — flat, with its `README.md` (with *Working on this realm*) — and its `chronicle/<name>/`. The Architect links it here, in the root README and in the atlas.
 
 ---
 
