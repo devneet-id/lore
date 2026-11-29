@@ -43,7 +43,7 @@ The one map of which seat keeps which path. A pull request that touches a path o
 
 | Path | Seat |
 |---|---|
-| `LAWS.md`, `covenant/`, `mandate/` (every page — see [Handing over a seat](#handing-over-a-seat)), `CODEOWNERS` | Magistrate |
+| `LAWS.md`, `covenant/`, `mandate/` (every page — see [Handing over a seat](#handing-over-a-seat)), `llms.txt`, `CODEOWNERS` | Magistrate |
 | `.github`: `CONTRIBUTING.md`, issue and pull request templates, `CODEOWNERS` | Magistrate |
 | `atlas/`; in `README.md` = `AGENTS.md`: *Where to start* and *The reading path* | Architect |
 | `.github`: `profile/README.md` | Architect |
