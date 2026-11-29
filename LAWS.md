@@ -79,7 +79,7 @@ A release is published only on the release owner's yes, after the agent's releas
 A realm's docs describe the released version: updated after the release, from the *Lore* lines of its pull requests. A division without releases updates them as its work lands. → [workflow.md](covenant/workflow.md#docs-follow-the-release)
 
 ### Article 21 — The shape of a realm
-Every realm is kept by its project division. It is flat, with one README that says what it is, how to work on it, and how its pages are laid out. A `-dev` repo is one way to develop, not a must. → [workflow.md](covenant/workflow.md#the-shape-of-a-realm)
+Every realm is kept by its project division. It is flat, with one README that says what it is, how to work on it, and how its pages are laid out. Its workshop is the division's choice; the practice is a `dev` branch in its own repo, not a separate repo. → [workflow.md](covenant/workflow.md#the-shape-of-a-realm)
 
 ## VI. Lore issues
 

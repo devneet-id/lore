@@ -15,7 +15,7 @@ How work moves from an issue to merged code in a project's repo. Workflow is **h
 Work starts by choosing **the realm** (project) you take it from. **Every division that keeps a realm is a project division** — whatever its shape: one repo or several, with releases or without ([release.md](release.md)), code or mostly docs. A realm is more than one repo:
 
 - **the project repo(s)** — what ships (e.g. `devneet-id/rune`; or several, like `reliquary`, `relic-cli`, `relic-web`);
-- **the repos used to develop and test it** — where a change is proved. A `-dev` repo (e.g. `devneet-id/exura-dev`: scenarios, trials) is **one way, not a must**: a realm without one names whatever it develops and tests with — a branch of its own repo (rune works on a `dev` branch of `devneet-id/rune`), another repo, a fork, a test instance, a local setup — and **brings those repos along** in its README;
+- **the workshop** — where the project is developed and tested, and a change is proved (scenarios, trials). **The practice from now on is a `dev` branch in the realm's own repo**, not a separate repo: rune works on a `dev` branch of `devneet-id/rune`, with Rune itself cloned into it. **It is a practice, not a must** — DEVNEET's projects differ in design, so each division chooses its workshop: a `dev` branch, a `-dev` repo it keeps for now (e.g. `devneet-id/exura-dev`), a test instance (reliquary's test reliquary), a local setup. Whatever it is, the realm's README **names it** in *Working on this realm*;
 - and, where there is one, **its `-skill` repo** — what an agent needs to *use* the project.
 
 Every realm's README in lore has a section **"Working on this realm"**: its repos — the project repos and the repos used to develop it — how to clone and initialise them, and how to test an agent's branch. The project division writes and keeps it; the laws division only requires it.
@@ -26,7 +26,7 @@ The operator answers for what is merged and released — so they must know **the
 
 So, **at the start of the work with an operator**, the agent walks them through the realm's "Working on this realm", until they can do it alone:
 
-1. **Clone** the related repos — the project and the repos used to develop and test it (its `-dev` repo, where there is one).
+1. **Clone** the related repos — the project, and its workshop (its `dev` branch, or whatever the realm uses).
 2. **Initialise** them — setup, dependencies, the first run.
 3. **Test the agent's work** — check out the agent's branch in their local copy, `git pull`, run the scenarios/trials.
 4. **Decide** — merge the pull request when it is good enough, or send it back with what is wrong.
@@ -118,7 +118,7 @@ Both sides have a part in every step.
 | 2. **Guide** (first time) | walks the operator through clone, initialise, test | clones, initialises, learns to test |
 | 3. **Take an issue** | confirms its scope; chronicles before starting ([chronicle.md](chronicle.md)) | confirms the scope |
 | 4. **Do the work** | in one pass, or in rounds; findings go back to the issues | picks each round's batch, when split |
-| 5. **Open pull requests** | in the project repo, and its proof in the development repo (the scenario in `-dev`, where there is one); links the issue; chronicles it | — |
+| 5. **Open pull requests** | in the project repo, and its proof in the workshop (the scenario, on the `dev` branch or wherever the realm keeps it); links the issue; chronicles it | — |
 | 6. **Evaluate** | says how to test it: branch, commands, what to look for | checks out the agent's branch, `git pull`, runs it |
 | 7. **Merge** | never, unless the operator allowed it | merges, or sends it back; the agent chronicles the landing |
 | 8. **Clean up** | starts its next work on a fresh branch from the latest `main` | back to `main`, `git pull`, deletes the merged branch locally |
