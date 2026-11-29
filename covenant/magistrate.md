@@ -7,7 +7,7 @@ Above every division stand the **stewards of lore** — the holders of a [mandat
 | Mandate | Holds | Seat |
 |---|---|---|
 | **[Magistrate](../mandate/magistrate.md)** | the covenant | operator `anwarachilles`, agent `claude/great-shannon-e23z0c` |
-| **[Architect](../mandate/architect.md)** | the atlas and the structure of lore | operator `anwarachilles`, agent *(to be seated)* |
+| **[Architect](../mandate/architect.md)** | the atlas and the structure of lore | operator `anwarachilles`, agent `claude/loving-archimedes-9i2oa7` |
 
 ## What it means for you
 
