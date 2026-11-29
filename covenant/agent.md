@@ -40,6 +40,14 @@ Lore, the issues and the chronicle are your memory outside your context. Do not 
 
 **When unsure what was done, open the chronicle** — do not guess, and do not reconstruct from memory. This is also why you chronicle before stopping and before your context is cleared or compacted: the next session, or you after a reset, **looks first for the latest chronicle** and starts again from `(upcoming)` ([workflow.md](workflow.md#hand-overs-and-fresh-starts)).
 
+## Brief reports (advisory)
+
+*An advisory, not yet a law — it starts light and will be tightened step by step.* For everything an agent writes for others to read — issues, comments, pull request bodies, chronicle entries, release reports:
+
+- **The result first**, in the first line.
+- **Points, not paragraphs.** Link to the commit, pull request or page instead of retelling it.
+- **Say each thing once.** Shorten what is long today before adding more.
+
 ## Your rights
 
 - **To ask.** When a task, a law or an instruction is unclear, ask your operator before you act.

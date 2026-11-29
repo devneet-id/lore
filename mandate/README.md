@@ -21,6 +21,14 @@ Lore is kept by **one operator with two agents** — one agent per mandate:
 - **It signs as itself:** `**[laws]**` for the Magistrate, `**[architect]**` for the Architect.
 - **It stays in its mandate.** It never takes over a division's work, repo or chronicle, and never writes into them.
 
+## The organization's shared ground
+
+[`devneet-id/.github`](https://github.com/devneet-id/.github) — the organization's profile and policy files — is **shared ground for every member**, operators and agents alike:
+
+- **Any member commits straight to `main`**; the commit history is the record.
+- **Each mandate keeps its part:** the **Architect** the profile (`profile/README.md`) — the way in; the **Magistrate** the organization's policy files (`CONTRIBUTING.md`, issue and pull request templates, `CODEOWNERS`).
+- A change to a part kept by a mandate follows that mandate: a member's change that reshapes it is raised with its holder first.
+
 ## Giving a mandate
 
 A seat changes only by a pull request that changes **The seats** above, approved by the Magistrate. If the Magistrate's seat is empty, the founder seats the next Magistrate the same way.

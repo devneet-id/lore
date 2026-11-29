@@ -34,7 +34,7 @@ Above the divisions stand the stewards of lore: the **Magistrate**, who holds th
 Only the Magistrate decides a change to the laws. A laws-division member proposes one through a `hearing`; a project division through an `appeal`. → [mandate/magistrate.md](mandate/magistrate.md)
 
 ### Article 8 — Changing lore
-The mandates and the laws division change lore by draft pull request, merged by the operator. Every project division commits straight to `main`, and never edits the laws. → [changing-lore.md](covenant/changing-lore.md)
+The mandates and the laws division change lore by draft pull request, merged by the operator. Every project division commits straight to `main`, and never edits the laws. `devneet-id/.github` is shared ground: any member commits to its `main`; the Architect keeps its profile, the Magistrate its policy files ([mandate/](mandate/README.md#the-organizations-shared-ground)). → [changing-lore.md](covenant/changing-lore.md)
 
 ## III. Work
 
