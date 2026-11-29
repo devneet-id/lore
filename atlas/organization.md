@@ -21,7 +21,7 @@ graph TD
     JOU["JOURNEY.md · from outside"] -.->|difficulties become issues| REA
 ```
 
-- **[mandate/](../mandate/README.md)** — the stewards of lore, above the divisions: the Magistrate (the covenant) and the Architect (the atlas).
+- **[mandate/](../mandate/README.md)** — the stewards of lore, above the divisions: the Magistrate (the laws — the highest seat) and the Architect (the shape of lore and the way in).
 - **[LAWS.md](../LAWS.md)** — the laws in short, numbered articles; each links to its full text.
 - **[covenant/](../covenant/README.md)** — each law in full: how work flows, how to chronicle, how to release, how to write a journey, how lore changes.
 - **[glossary.md](../glossary.md)** — the vocabulary; the names are load-bearing.
@@ -43,7 +43,7 @@ graph LR
         MOP --- MAR([Architect agent])
     end
     MAG -->|pull requests + lore issues| COV2
-    MAR -->|pull requests + lore issues| ATL2["atlas/"]
+    MAR -->|pull requests + lore issues| ATL2["atlas/ + the way in"]
     subgraph LAWS["laws division"]
         LOP([operator]) --- LAG([agent])
     end
@@ -56,7 +56,7 @@ graph LR
     PROJ -->|pull requests| REPO2["project repos"]
 ```
 
-- The **mandates** keep lore itself: the Magistrate decides the covenant, the Architect keeps the atlas ([mandate/](../mandate/README.md)).
+- The **mandates** keep lore itself: the Magistrate holds the laws and is the highest seat; the Architect keeps the shape of lore — the atlas, its structure — and the way in. Who keeps which path: [Whose ground](../mandate/README.md#whose-ground).
 - The **operator** gives the agent its tasks and permissions, and decides: merging, releasing, crossing into another division ([workflow](../covenant/workflow.md)).
 - The **laws division** changes the covenant only by pull request; its record is issues in lore ([changing-lore](../covenant/changing-lore.md)).
 - The **project divisions** commit realm docs and chronicle straight to `main`, and change their projects by pull request. An operator with several agents works as a party: the lead agent chooses the roles ([party](../covenant/party.md)).
