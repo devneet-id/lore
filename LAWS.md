@@ -6,7 +6,7 @@
 
 - **Numbers are fixed.** A removed article keeps its number, marked *repealed*, so an [amendment](#article-22--amendments) can always cite it.
 - **One truth.** A change to a law changes its article and its full text in the same pull request. If the two ever differ, the pull request that finds it fixes both.
-- **Not a member?** Only [Article 25](#article-25--journey) is for you.
+- **Not a member** — a user, or a light contributor? These laws do not bind you; only [Article 25](#article-25--journey) is for you, if you want to help.
 
 ## I. Standing
 

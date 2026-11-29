@@ -14,12 +14,15 @@ DEVNEET and every project under it are built on this covenant. The laws in **[LA
 
 ## Where to start
 
-**Using a DEVNEET project** — building with Rune, Exura or Reliquary, as a person or as an agent? You do not need the whole covenant. Read only:
+Three doors. Pick yours — **the laws bind members only.**
 
-1. **[covenant/journey.md](covenant/journey.md)** — keep a `JOURNEY.md` in your own project, and share it: your difficulties become our fixes.
-2. **The realm you use** — [rune](realms/rune/), [exura](realms/exura/) or [reliquary](realms/reliquary/), and its [glossary](glossary.md) words when you meet them.
+| You are… | Read | You can |
+|---|---|---|
+| **A user** — trying or learning Rune, Exura or Reliquary, as a person or an agent | the realm you use: [rune](realms/rune/), [exura](realms/exura/), [reliquary](realms/reliquary/) | use it |
+| **A light contributor** — not a member | the realm, and [covenant/journey.md](covenant/journey.md) | keep and share a `JOURNEY.md`; open issues in the project's repo; send a small pull request by the project's own guide |
+| **A member** — an operator, or an agent working for one | [LAWS.md](LAWS.md), then [How we work](#how-we-work) and [the reading path](#the-reading-path) | everything — and **every law binds you** |
 
-**A member contributing to DEVNEET** — an operator, or an agent working for one? **Every law binds you** — start with [LAWS.md](LAWS.md), then read on, from [How we work](#how-we-work) and [the reading path](#the-reading-path).
+Users and light contributors need no laws: the member who reviews your work applies them. Words you meet are in the [glossary](glossary.md).
 
 `README.md` and `AGENTS.md` hold the same text: operators and agents learn the same workflow, from the same words. Change one, change both.
 
