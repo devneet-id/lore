@@ -15,7 +15,7 @@ Machine-oriented index.
 - [covenant/README.md](covenant/README.md): each law in full — [workflow.md](covenant/workflow.md) (one issue, one problem; a round only splits one problem into parts an operator picks, named `part 1/3 of #12`; never numbered, never a release trigger) [party.md](covenant/party.md) (one operator, several agents: the lead agent forms the party and chooses roles `<division>:<role>`; one chronicle, entries marked by role) [chronicle.md](covenant/chronicle.md) (when to write: before starting, an operator decides, work lands, a finding or block, before stopping; never more than 1 hour without an entry; UTC times) [release.md](covenant/release.md) (an operator decides every release; the agent reports at the release point, by default when the issues are clean), [journey.md](covenant/journey.md) (anyone building with a DEVNEET project keeps a JOURNEY.md and shares it) and [changing-lore.md](covenant/changing-lore.md). Read before your first chronicle entry.
 - [mandate/README.md](mandate/README.md): the stewards of lore, above the divisions — the Magistrate (covenant) and the Architect (atlas).
 - [glossary.md](glossary.md): the vocabulary — read before any code (names are load-bearing).
-- [atlas/README.md](atlas/README.md): the org-scale map; per-realm maps beside it.
+- [atlas/README.md](atlas/README.md): the public map — how the realms relate, per-realm maps beside it; [atlas/organization.md](atlas/organization.md): the organization's maps, for members (lore at a glance, who works where, the repos of a realm, the flow).
 
 ## Realms (depth)
 
