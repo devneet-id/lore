@@ -12,7 +12,8 @@ What this repo holds, and the axis each part answers.
 graph TD
     LORE([lore])
     LORE --> MAN["mandate/ · stewards"]
-    LORE --> COV["covenant/ · laws"]
+    LORE --> LAW["LAWS.md · the articles"]
+    LAW --> COV["covenant/ · laws in full"]
     LORE --> GLO["glossary.md · words"]
     LORE --> ATL["atlas/ · space"]
     LORE --> REA["realms/ · depth"]
@@ -21,7 +22,8 @@ graph TD
 ```
 
 - **[mandate/](../mandate/README.md)** — the stewards of lore, above the divisions: the Magistrate (the covenant) and the Architect (the atlas).
-- **[covenant/](../covenant/README.md)** — the laws: how work flows, how to chronicle, how to release, how to write a journey, how lore changes.
+- **[LAWS.md](../LAWS.md)** — the laws in short, numbered articles; each links to its full text.
+- **[covenant/](../covenant/README.md)** — each law in full: how work flows, how to chronicle, how to release, how to write a journey, how lore changes.
 - **[glossary.md](../glossary.md)** — the vocabulary; the names are load-bearing.
 - **atlas/** — these maps.
 - **[realms/](../realms/README.md)** — one folder per project: its story and its reference.
@@ -49,7 +51,7 @@ graph LR
         POP([operator]) --- PAG([lead agent])
         PAG -.->|forms the party| PRO(["roles · rune:coder, rune:documenter…"])
     end
-    LAWS -->|pull requests + lore issues| COV2["covenant/"]
+    LAWS -->|pull requests + lore issues| COV2["LAWS.md + covenant/"]
     PROJ -->|straight to main| REA2["realms/ + chronicle/"]
     PROJ -->|pull requests| REPO2["project repos"]
 ```
@@ -61,20 +63,22 @@ graph LR
 
 ## Repos of a realm
 
-A realm is more than one repo. Each realm's README lists its own in "Working on this realm".
+A realm is more than one repo. Each realm's README lists its own in "Working on this realm", and names its **workshop** — where a change is developed and proved. The practice is a `dev` branch in the realm's own repo; each division chooses ([workflow](../covenant/workflow.md#choose-your-realm)).
 
 ```mermaid
 graph TD
     REALM([realm]) --> PRJ["project repo · the code that ships"]
-    REALM --> DEV["-dev repo · development and testing"]
+    REALM --> WSH["workshop · development and testing"]
     REALM --> SKL["-skill repo · what an agent needs to use it"]
+    WSH -.->|practice| BR["dev branch of the project repo"]
+    WSH -.->|or, the division's choice| OTH["-dev repo · test instance · local setup"]
 ```
 
-| Realm | Project | `-dev` | `-skill` |
+| Realm | Project | Workshop | `-skill` |
 |---|---|---|---|
-| rune | `rune` | `rune-dev` | `rune-skill` |
-| exura | `exura` · `exuraphp` · `exurajs` · `exuracss` | `exura-dev` | `exuraphp-skill` · `exurajs-skill` · `exuracss-skill` |
-| reliquary | `reliquary` · `relic-cli` · `relic-web` | — | `reliquary-skill` |
+| rune | `rune` | `dev` branch of `rune` | `rune-skill` |
+| exura | `exura` · `exuraphp` · `exurajs` · `exuracss` | `exura-dev` repo | `exura-skill` |
+| reliquary | `reliquary` · relics (`relic-cli`, `relic-web`, …) | a clone with `--local`; the test fork for the federation | `reliquary-skill` |
 
 ## The flow
 
@@ -85,7 +89,7 @@ graph LR
     A[choose realm] --> B[guide operator<br/>first time]
     B --> C[issue]
     C --> D[work<br/>one pass or rounds]
-    D --> E[pull request<br/>+ scenario in -dev]
+    D --> E[pull request<br/>+ scenario in the workshop]
     E --> F[operator tests<br/>agent's branch]
     F -->|good| G[operator merges]
     F -->|not yet| D
