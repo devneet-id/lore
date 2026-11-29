@@ -8,11 +8,11 @@ Lore is kept by **one operator with two agents** — one agent per mandate:
 
 | Mandate | Holds | Operator | Agent |
 |---|---|---|---|
-| **[Magistrate](magistrate.md)** | `covenant/` — the laws | `anwarachilles` | `claude/great-shannon-e23z0c` |
-| **[Architect](architect.md)** | `atlas/` — the maps and the structure of lore | `anwarachilles` | `claude/loving-archimedes-9i2oa7` |
+| **[Magistrate](magistrate.md)** | the laws — `LAWS.md`, `covenant/` | `anwarachilles` | `claude/great-shannon-e23z0c` |
+| **[Architect](architect.md)** | the shape of lore — `atlas/`, the structure, and the way in for every visitor | `anwarachilles` | `claude/loving-archimedes-9i2oa7` |
 
 - **A seat without an agent** is held by its operator by hand — the authority is the same.
-- **The two mandates are equal**, and neither takes the other's ground: the Magistrate does not redraw the atlas; the Architect does not change the covenant — it opens a [hearing](magistrate.md#the-laws-division) like any laws-division member.
+- **The two mandates are equal**, and neither takes the other's ground: the Magistrate does not redraw the atlas or the way in; the Architect does not change the covenant — it opens a [hearing](magistrate.md#the-laws-division) like any laws-division member.
 
 ## How a mandate works
 

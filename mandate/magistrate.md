@@ -17,6 +17,7 @@ The seat is held by **one operator and their agent, together**. When the seat ha
 - **Decides hearings and appeals** — and closes each one with a decision comment.
 - **Opens the `amendment` issues** that tell the divisions a law changed, **watches them, and closes them** once it judges that every division follows the law ([below](#the-magistrates-workflow)).
 - **Interprets the covenant** when its meaning is in doubt.
+- **Stays with the laws.** How visitors find their way into lore is the [Architect's](architect.md); a law it needs there is the Magistrate's, the way in is not.
 
 ## The Magistrate's workflow
 
