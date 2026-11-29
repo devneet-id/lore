@@ -15,24 +15,13 @@ Cross-project material lives up a level: the map in [atlas/](../atlas/), the voc
 - **Using a DEVNEET project?** The realm you use is all you need, with [covenant/journey.md](../covenant/journey.md). Its pages describe what you actually get: the released version.
 - **A member working on it?** Start from its README's *Working on this realm*; go into the folders it points to only when the work needs it ([covenant/agent.md](../covenant/agent.md#carry-little)).
 
-## Who keeps a realm
+## For members
 
-- **Every realm is kept by its project division**, whatever its shape: one repo or several, with releases or without, code or mostly docs ([covenant/workflow.md](../covenant/workflow.md#choose-your-realm)). The division commits its realm straight to `main` ([covenant/changing-lore.md](../covenant/changing-lore.md)). No other division writes in it; a finding for another realm goes to that division as an issue.
-- **A realm describes the released version.** While the work goes on, each pull request carries a *Lore* line: the realm pages it will change. After the release, the division updates them in one pass. A division that ships no release updates its realm as its work lands ([docs follow the release](../covenant/workflow.md#docs-follow-the-release)).
-- **Its atlas page** (`atlas/<realm>.md`) is kept by the division too, in the shared shape the [Architect](../mandate/architect.md) keeps.
+How a realm is kept and shaped is law, and lives in one place — read it there:
 
-## What every realm's README has
-
-- **What the project is**: one paragraph, for a user.
-- **How its pages are laid out**: which folders tell the story, which are technical.
-- **"Working on this realm"**, for members. The project division writes it; [covenant/workflow.md](../covenant/workflow.md) requires it. It lists:
-  - the **project repos**;
-  - the **workshop** — where they are developed and tested: by practice a `dev` branch in the realm's own repo; or a `-dev` repo, a test instance, a local setup — the division's choice;
-  - the **`-skill` repo**, where there is one;
-  - how to **clone and initialise** them;
-  - how to **test an agent's branch** before merging.
-
-  The agent walks its operator through this section once ([guide the operator first](../covenant/workflow.md#guide-the-operator-first)).
+- **Who keeps it, and how its docs follow the release:** [covenant/workflow.md](../covenant/workflow.md#choose-your-realm) ([docs follow the release](../covenant/workflow.md#docs-follow-the-release)); its division commits it straight to `main` ([changing-lore.md](../covenant/changing-lore.md)).
+- **What its README must have, and its flat shape:** [the shape of a realm](../covenant/workflow.md#the-shape-of-a-realm); what *Working on this realm* lists: [choose your realm](../covenant/workflow.md#choose-your-realm).
+- **Who keeps which path** — the realm, its chronicle, its atlas page: [Whose ground](../mandate/README.md#whose-ground).
 
 > **Adding a project?** A new realm changes the structure of lore, so propose it first as an issue labelled `seat:architect`, for the [Architect](../mandate/architect.md). Once agreed, its division creates `realms/<name>/` — flat, with its `README.md` (with *Working on this realm*) — and its `chronicle/<name>/`. The Architect links it here, in the root README and in the atlas.
 
