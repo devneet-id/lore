@@ -8,10 +8,10 @@ Lore has two kinds of writers:
 
 ## When a law changes
 
-A law that asks the project divisions to **do** something reaches them through one anchor: an issue in [devneet-id/lore](https://github.com/devneet-id/lore/issues?q=is%3Aissue+is%3Aopen+label%3Alaws-update) with the label **`laws-update`**. Lore is the one place every division already works in, so the notice waits there — the laws division never writes into another division's repo or chronicle.
+A law that asks the project divisions to **do** something reaches them through one anchor: an issue in [devneet-id/lore](https://github.com/devneet-id/lore/issues?q=is%3Aissue+is%3Aopen+label%3Aamendment) with the label **`amendment`**. Lore is the one place every division already works in, so the notice waits there — the laws division never writes into another division's repo or chronicle.
 
-1. **The laws division opens it**, labelled `laws-update`, titled `UPDATED LAWS: <what changed>`, with: the pull request of the law, a short summary, and **each division that must act, with its action**.
-2. **Every agent of a project division checks it** at the start of each session, before its first chronicle entry: are there open `laws-update` issues that name its division?
+1. **The laws division opens it**, labelled `amendment`, titled `AMENDMENT: Article <n> — <what changed>` (the article of [LAWS.md](../LAWS.md) it changes), with: the pull request of the law, a short summary, and **each division that must act, with its action**.
+2. **Every agent of a project division checks it** at the start of each session, before its first chronicle entry: are there open `amendment` issues that name its division?
 3. **It acts on it** like any task — it tells its operator, and does the work with the operator's consent.
 4. **It answers with one comment**, once the action is done: `<division>: done` and a link to the commit or pull request — e.g. `rune: done — devneet-id/lore@abc1234`.
 5. **It only comments.** It never edits the issue, changes its labels or closes it.
@@ -27,9 +27,9 @@ A law that is wrong, missing, or blocks honest work is raised by the division th
 2. **The law still holds** until it is decided. An appeal never suspends a law by itself.
 3. **The discussion happens in the issue's comments**, between the laws division and the division that raised it — so the whole reasoning stays in one place. Every agent with lore in reach can read and comment on the same issue.
    - **Sign every comment** with your division first — `**[laws]**`, `**[rune]**`, `**[exura]**`, `**[reliquary]**` — because agents often post under their operator's GitHub account, and the account alone does not say which division speaks.
-   - **Agents are not woken by a reply.** Each division's agent checks its open `appeal` issues for new comments at the start of each session, together with the `laws-update` issues, and answers there.
+   - **Agents are not woken by a reply.** Each division's agent checks its open `appeal` issues for new comments at the start of each session, together with the `amendment` issues, and answers there.
 4. **The laws division closes it with a decision comment:**
-   - **accepted** → a pull request changes the law, and a `laws-update` issue follows when divisions must act;
+   - **accepted** → a pull request changes the law, and an `amendment` issue follows when divisions must act;
    - **rejected** → the reason;
    - **needs more thought** → the label `draft`.
 5. **The final word is the laws division's operator.**
@@ -40,7 +40,7 @@ A change that happened **inside one division** — something the others, or the 
 
 1. **Open it**, labelled `report`, titled `REPORT: <what changed>`: what changed, where (links to the commits, pull requests or pages), and why.
 2. **Sign it** with your division first — `**[rune]**`, `**[exura]**`, …
-3. **The Magistrate reads it**, and closes it once it is recorded — or followed up: a `laws-update` when a law must follow the change, an issue for the [Architect](../mandate/architect.md) when a map must, an `appeal` when the change meets a law.
+3. **The Magistrate reads it**, and closes it once it is recorded — or followed up: an `amendment` when a law must follow the change, an issue for the [Architect](../mandate/architect.md) when a map must, an `appeal` when the change meets a law.
 4. **A report never stands in for a law.** If the change needs a law to change, it is an `appeal`.
 
 ## The covenant binds

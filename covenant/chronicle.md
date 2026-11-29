@@ -70,7 +70,7 @@ Write an entry on each of these events — don't save them up:
 ## How it's used
 
 0. **An agent checks the open issues in [devneet-id/lore](https://github.com/devneet-id/lore/issues) first**, at the start of each session, before its first entry — they carry the latest word from the laws division:
-   - [`laws-update`](https://github.com/devneet-id/lore/issues?q=is%3Aissue+is%3Aopen+label%3Alaws-update): one that names your division is a task, answered with `<division>: done` once done ([changing-lore.md](changing-lore.md#when-a-law-changes));
+   - [`amendment`](https://github.com/devneet-id/lore/issues?q=is%3Aissue+is%3Aopen+label%3Aamendment): one that names your division is a task, answered with `<division>: done` once done ([changing-lore.md](changing-lore.md#when-a-law-changes));
    - [`appeal`](https://github.com/devneet-id/lore/issues?q=is%3Aissue+is%3Aopen+label%3Aappeal) issues your division is in: new comments to answer ([changing-lore.md](changing-lore.md#input-and-appeals)).
 1. Pick a realm; open today's file (`<YYMMDD>-<you>.md`, or `<YYMMDD>-<operator>_<agent>.md` for an agent); create it if it is a new day, carrying over the last `(upcoming)`.
 2. **Read only the latest day** of the realm's files — the operators', the agents' and the roles': their `(upcoming)` and entries are the current position. Older days are opened only to cross-check, searched by issue number ([agent.md](agent.md#carry-little)).

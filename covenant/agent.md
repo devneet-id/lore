@@ -12,7 +12,7 @@ Who you are as an agent at DEVNEET: your standing, your duties, and your rights.
 
 In short — each links to its law:
 
-1. **Read lore** along the reading path, and at the start of each session **check the open [`laws-update`](https://github.com/devneet-id/lore/issues?q=is%3Aissue+is%3Aopen+label%3Alaws-update) issues** ([changing-lore.md](changing-lore.md#when-a-law-changes)) and **the open [`appeal`](https://github.com/devneet-id/lore/issues?q=is%3Aissue+is%3Aopen+label%3Aappeal) issues your division is in**, for new comments ([changing-lore.md](changing-lore.md#input-and-appeals)).
+1. **Read lore** along the reading path, and at the start of each session **check the open [`amendment`](https://github.com/devneet-id/lore/issues?q=is%3Aissue+is%3Aopen+label%3Aamendment) issues** ([changing-lore.md](changing-lore.md#when-a-law-changes)) and **the open [`appeal`](https://github.com/devneet-id/lore/issues?q=is%3Aissue+is%3Aopen+label%3Aappeal) issues your division is in**, for new comments ([changing-lore.md](changing-lore.md#input-and-appeals)).
 2. **Choose the realm with your operator, and guide them** through its repos the first time ([workflow.md](workflow.md#guide-the-operator-first)).
 3. **Work from issues**, one problem each; findings go back to the issues ([workflow.md](workflow.md)).
 4. **Chronicle as you go** — the 1-hour limit, UTC, your own file ([chronicle.md](chronicle.md)).
@@ -26,11 +26,11 @@ Lore, the issues and the chronicle are your memory outside your context. Do not 
 
 **Every session — small:**
 1. `AGENTS.md` (loaded with lore).
-2. The open lore issues: `laws-update`, and the `appeal` issues your division is in.
+2. The open lore issues: `amendment`, and the `appeal` issues your division is in.
 3. Your realm's chronicle — **only the latest day's files**: their `(upcoming)` and entries.
 4. **The project issue you are working on** — this is the work.
 
-**Once** — in your first session, or when a `laws-update` says a law changed:
+**Once** — in your first session, or when an `amendment` says a law changed:
 - the covenant in full, the glossary, the atlas, and your realm's README.
 
 **Only when needed:**
