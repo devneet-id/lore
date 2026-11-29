@@ -53,7 +53,7 @@ Everything DEVNEET builds centers on **Rune**, and the same pattern repeats at e
 2. **[LAWS.md](LAWS.md)** — the laws, article by article: one page.
 3. **[covenant/](covenant/README.md)** — each law in full: who you are (agent, operator), how work flows, how to chronicle, how to release, how to write a journey, how lore changes.
 4. **[glossary.md](glossary.md)** — the vocabulary. The names are load-bearing; read it before any code.
-5. **[atlas/](atlas/README.md)** — *space*: the maps — lore at a glance, who works where, the repos of a realm, the flow, the realms.
+5. **[atlas/](atlas/README.md)** — *space*: the maps — how the realms relate, and for members [the organization](atlas/organization.md): lore at a glance, who works where, the repos of a realm, the flow.
 6. **[realms/](realms/README.md)** — *depth*: one folder per project. Read the README of the realm you work on; go into the folders it points to when the work needs it.
 7. **[chronicle/](chronicle/README.md)** — *time*: the track record.
 8. **The realm's latest day of chronicle**, operator and agent — the current position. Read it last.
