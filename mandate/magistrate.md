@@ -1,6 +1,6 @@
 # Mandate · Magistrate
 
-The laws division may have many members; the covenant has **one judge**. That judge is the **Magistrate** — the one seat whose holder decides what the covenant says. It holds a [mandate](README.md), equal to the [Architect](architect.md).
+The laws division may have many members; the covenant has **one judge**. That judge is the **Magistrate** — the one seat whose holder decides what the covenant says. It holds a [mandate](README.md) — **the highest seat**, above the [Architect](architect.md) and every seat added later.
 
 ## The seat
 
@@ -48,7 +48,7 @@ An agent whose operator is not the Magistrate, asked to change the covenant, nam
 
 ## Handing over the seat
 
-The seat changes only by a pull request that changes **The seat** above, approved by the Magistrate who holds it. If the seat is empty, the founder seats the next Magistrate the same way ([mandate/](README.md#giving-a-mandate)).
+The seat changes only by a pull request that changes **The seat** above, approved by the Magistrate who holds it; if the seat is empty, the founder approves it. This page itself changes only with the founder's approval ([mandate/](README.md#handing-over-a-seat)).
 
 ---
 
