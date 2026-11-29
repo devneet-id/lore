@@ -45,9 +45,11 @@ The one map of which seat keeps which path. A pull request that touches a path o
 |---|---|
 | `LAWS.md`, `covenant/`, `mandate/` (every page — see [Handing over a seat](#handing-over-a-seat)), `llms.txt`, `CODEOWNERS` | Magistrate |
 | `.github`: `CONTRIBUTING.md`, issue and pull request templates, `CODEOWNERS` | Magistrate |
-| `atlas/`; in `README.md` = `AGENTS.md`: *Where to start* and *The reading path* | Architect |
+| `atlas/` (except `atlas/<project>.md`); `realms/README.md`; in `README.md` = `AGENTS.md`: *Where to start* and *The reading path* | Architect |
 | `.github`: `profile/README.md` | Architect |
-| `realms/<project>/`, `chronicle/<project>/` | the project's division |
+| `chronicle/README.md` | Magistrate |
+| `realms/<project>/`, `chronicle/<project>/`, `atlas/<project>.md` | the project's division |
+| `glossary.md` | shared — each division adds its own words straight to `main`; the Architect keeps its shape |
 
 ## The organization's shared ground
 
