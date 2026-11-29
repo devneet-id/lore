@@ -16,6 +16,7 @@ The seat is held by **one operator and their agent, together**. When the seat ha
 - **Keeps the atlas.** The shared maps — lore at a glance, who works where, the repos of a realm, the flow, the realms map — are the Architect's to draw and keep true.
 - **Follows the laws onto the maps.** When the Magistrate changes a law that a map shows (the flow, who works where), the Architect redraws that map, so the atlas never contradicts the covenant.
 - **Keeps the structure of lore** — its folders, the reading path's order, the *Next →* chain — and proposes changes to it as issues labelled `atlas`.
+- **Keeps the way in.** How every visitor — a user, a light contributor, a member — finds their door: the *Where to start* of the root README, the reading path, and the organization profile (`devneet-id/.github`). A visitor who is not a member must never take the laws for a must.
 - **Leaves each realm's own pages to its division.** A project division still updates its realm's page in the atlas (`atlas/<realm>.md`) after a release ([workflow.md](../covenant/workflow.md#docs-follow-the-release)); the Architect keeps it in the shared shape, and raises what does not fit as an issue for that division.
 
 ## What the Architect does not do
