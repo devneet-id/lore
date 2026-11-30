@@ -1,6 +1,6 @@
 # The Atlas · Organization
 
-*For members — operators and their agents.* The maps of how DEVNEET works: what lore holds, who works where, the repos of a realm, the flow. Each box gets one line here; its full meaning lives where the link points: words in the [glossary](../glossary.md), rules in [LAWS.md](../LAWS.md) and the [covenant](../covenant/README.md), depth in the [realms](../realms/README.md), the log in the [chronicle](../chronicle/README.md).
+*For members — operators and their agents.* The maps of how DEVNEET works: what lore holds, who works where, the life of an issue, how a law changes, the life of a seat, the repos of a realm, the flow of a division. Each box gets one line here; its full meaning lives where the link points: words in the [glossary](../glossary.md), rules in [LAWS.md](../LAWS.md) and the [covenant](../covenant/README.md), depth in the [realms](../realms/README.md), the log in the [chronicle](../chronicle/README.md).
 
 Not a member? These maps show the laws at work, and the laws do not bind you: the [realms map](README.md) is yours.
 
@@ -39,10 +39,8 @@ graph LR
     OP([operator]) -->|tasks, permissions| AG([agent])
     AG -->|reports, asks| OP
     subgraph MAN["mandates · stewards of lore"]
-        MOP([operator]) --- MAG([Magistrate agent])
-        MOP --- MAR([Architect agent])
+        MAG(["Magistrate · the highest seat"]) -->|decides its hearings| MAR([Architect])
     end
-    MAG -->|pull requests + lore issues| COV2
     MAR -->|pull requests + lore issues| ATL2["atlas/ + the way in"]
     subgraph LAWS["laws division"]
         LOP([operator]) --- LAG([agent])
@@ -51,7 +49,9 @@ graph LR
         POP([operator]) --- PAG([lead agent])
         PAG -.->|forms the party| PRO(["roles · rune:coder, rune:documenter…"])
     end
-    LAWS -->|pull requests + lore issues| COV2["LAWS.md + covenant/"]
+    MAG -->|pull requests + lore issues| COV2["LAWS.md + covenant/"]
+    LAWS -.->|hearing| MAG
+    PROJ -.->|appeal, report| MAG
     PROJ -->|straight to main| REA2["realms/ + chronicle/"]
     PROJ -->|pull requests| REPO2["project repos"]
 ```
@@ -60,6 +60,69 @@ graph LR
 - The **operator** gives the agent its tasks and permissions, and decides: merging, releasing, crossing into another division ([workflow](../covenant/workflow.md)).
 - The **laws division** changes the covenant only by pull request; its record is issues in lore ([changing-lore](../covenant/changing-lore.md)).
 - The **project divisions** commit realm docs and chronicle straight to `main`, and change their projects by pull request. An operator with several agents works as a party: the lead agent chooses the roles ([party](../covenant/party.md)).
+
+## The life of an issue
+
+Every lore issue and pull request carries labels that read as one sentence ([labels](../mandate/README.md#labels)): a **kind** · for or from **`realm:`** · kept by **`seat:`** · that needs **`need:`**.
+
+```mermaid
+graph LR
+    O["opened<br/>kind + realm: / seat:"] --> N{"need: ?"}
+    N -->|"need:magistrate, need:architect"| D["that seat decides<br/>in a comment"]
+    N -->|none| T
+    D -->|accepted| T["task<br/>for its seat: or realm:"]
+    D -->|"more thought"| DR[draft]
+    D -->|rejected| X([closed])
+    DR -.-> D
+    T --> P["pull request<br/>links the issue"]
+    P --> G{"another seat's ground?"}
+    G -->|yes| A["that seat's need:<br/>its approval comment"]
+    G -->|no| M
+    A --> M["need:operator<br/>the operator merges"]
+    M --> C([closed])
+```
+
+- **Opened** — one kind (`report`, `appeal`, `hearing`, `draft`, `task`, `amendment`), with the `realm:` it comes from or asks to act, and the `seat:` that keeps it.
+- **`need:`** — whose decision it waits for. **A seat's queue** is its `seat:` and its `need:` together.
+- **Decided** — in a comment by the seat it needs: accepted, `draft`, or rejected ([changing-lore](../covenant/changing-lore.md)).
+- **Pull request** — on another seat's ground ([Whose ground](../mandate/README.md#whose-ground)) it carries that seat's `need:`; the operator merges only after its approval comment.
+- **Merge** is always the operator's (Article 11).
+
+## How a law changes
+
+From a division's difficulty to every division following the new law ([changing-lore](../covenant/changing-lore.md), [magistrate](../mandate/magistrate.md)).
+
+```mermaid
+graph LR
+    R["report / appeal<br/>realm:x · need:magistrate"] --> MAG{Magistrate}
+    H["hearing<br/>seat:… · need:magistrate"] --> MAG
+    MAG -->|accepted| PR["pull request<br/>LAWS.md + covenant/"]
+    PR --> OP[operator merges]
+    OP --> AM["amendment<br/>seat:magistrate · realm: per division"]
+    AM --> DV["each division acts<br/>answers division: done"]
+    DV --> CL["Magistrate closes it"]
+    OP -.->|a map the law moved| ARC["Architect redraws the atlas"]
+```
+
+## The life of a seat
+
+A seat is held **per session**, so that duties never overlap and an agent's memory stays light ([Handing over a seat](../mandate/README.md#handing-over-a-seat)).
+
+```mermaid
+graph LR
+    S["seated<br/>PR changes The seats"] --> W["a session works<br/>seat: issues + PRs"]
+    W --> H{"stops, or context<br/>cleared / compacted"}
+    H -->|same agent| C["hand-over comment<br/>in its open issue"]
+    C --> W
+    H -->|"new agent, same operator"| P1["PR · The seats<br/>the operator merges"]
+    H -->|new operator| P2["PR · The seats<br/>the Magistrate approves"]
+    P1 --> S
+    P2 --> S
+```
+
+- **Same agent** — the next session reads the hand-over comment first, then its queue ([The Architect's workflow](../mandate/architect.md#the-architects-workflow), [The Magistrate's workflow](../mandate/magistrate.md#the-magistrates-workflow)).
+- **The Magistrate's own seat** is approved by the Magistrate who holds it — or by the founder, if it is empty.
+- **No time limit**: a seat is never declared empty for inactivity.
 
 ## Repos of a realm
 
@@ -80,7 +143,7 @@ graph TD
 | exura | `exura` · `exuraphp` · `exurajs` · `exuracss` | `exura-dev` repo | `exura-skill` |
 | reliquary | `reliquary` · relics (`relic-cli`, `relic-web`, …) | a clone with `--local`; the test fork for the federation | `reliquary-skill` |
 
-## The flow
+## The flow of a division
 
 From choosing a realm to a release ([workflow](../covenant/workflow.md), [release](../covenant/release.md)).
 
