@@ -58,6 +58,32 @@ The options, with their defaults:
 
 Specter writes what it casts into `.echoes/<runite>/cast.json` (`alive: true` while it is cast). `Specter::exit('{{self}} stamp')` marks it as no longer alive.
 
+## Beyond the runite — a worker that stays
+A hidden cast still belongs to its moment. A **detached** cast outlives the runite: it gets its own session and Specter hands back its **PID**.
+```php
+Chanter::cast('start', function() {
+  $pid = Specter::cast('{{self}} work', ['detach' => true, 'title' => 'worker', 'log' => __DIR__ . '/worker.log']);
+  Whisper::echo($pid ? "worker started: $pid{{nl}}" : "worker is already alive{{nl}}");
+}, 'Start the worker.');
+
+Chanter::cast('stop', function() {
+  Whisper::echo(Specter::alive('worker') && Specter::kill('worker') ? "worker stopped{{nl}}" : "no worker{{nl}}");
+}, 'Stop the worker.');
+
+Chanter::cast('work', function() {
+  Specter::loop(function($tick) {
+    // one unit of work, then a pause
+  }, sleep: 1000);
+}, 'The worker itself: a loop with a pause.');
+```
+- One title, one process: a second `start` returns `false` while the first is alive.
+- `Specter::kill()` ends the whole group (TERM, then KILL after 2 s). A zombie counts as ended.
+- `Specter::loop()` never spins without a pause; it keeps a heartbeat soul `beat:<title>`.
+- `Specter::run($cmd, timeout: 900, log: $file)` runs one command to its end and tells its exit code — for a job, not a service.
+- Trialled on Linux; Windows and macOS are written, not confirmed yet.
+
+A full recipe: [A Runite as a Server Service](../../engravings/service.md).
+
 ## Seer — a loop that watches
 The seer calls your function again and again (every 100 ms) with a spinner frame, until it returns `true` or a glitch happens.
 ```php

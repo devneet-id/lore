@@ -41,3 +41,6 @@ Chanter::cast('notes', function() {
 - Save with `(object)`: an empty array would be read as *get*, not *set*.
 - `Cipher::id('n')` gives every record a unique id.
 - Remember `Keeper::begin()` / `Keeper::end()` in the runite — see [Traps](traps.md).
+
+## Shared by many processes
+When two processes write the same item, a plain read-then-write can lose one of them. Change it in one step instead: `Keeper::item('counter', fn($old) => ($old ?? 0) + 1)` holds an exclusive lock while it reads, changes and writes — four processes adding 25 each give exactly 100. To lock every read and write of an item, list it in `$KEEPER_LOCK` (or set `true`); `$KEEPER_LOCK_WAIT` is how long a process waits before a glitch names the item.

@@ -30,6 +30,7 @@ Chanter::cast('ping', function() {
 - `.echoes/` does the work a `.env` file does elsewhere: it sits **next to the runite**, holds what belongs to this machine and this runite only, and stays **out of git** — `php cast sentinel --gitignore` hides every `.echoes/` (and `vendor/`).
 - Each runite has its own folder (`.echoes/cast/`, `.echoes/ember/`…), so two runites in one folder never read each other's settings.
 - Settings **do not travel**: items are never shards, so a relic does not carry them. Whoever opens the relic sets their own — say so in a cast like `config` above.
+- Settings for Keeper itself are essences a runite sets before `Keeper::begin()`: `$KEEPER_LOCK` (`false` / `true` / a list of item names — read and write under a file lock), `$KEEPER_LOCK_WAIT` (seconds, default 5), `$KEEPER_TOLERATE`; likewise `$AETHER_FOOTER` and `$WHISPER_COLOR`.
 - Keeper must be engraved with its flow: `Keeper::begin()` / `Keeper::end()`. Without them `Keeper::item()` saves nothing ([Keeper](../acts/1-first-resonance/keeper.md)).
 
 ## Why not `.env`

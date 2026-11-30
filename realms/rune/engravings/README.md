@@ -16,5 +16,6 @@ Every recipe is taken from runites that were run against Rune.
 | [Bundle a Small Website](bundling.md) | Act 2 |
 | [Many Runites in One Folder](many-runites.md) | Act 3 |
 | [Runites in Sub Folders](nested.md) | Act 3 |
+| [A Runite as a Server Service](service.md) | Act 3 |
 
 And when something feels wrong: **[Traps](traps.md)**.

@@ -20,6 +20,7 @@ Then call `notes_keep();` after each add, edit and remove.
 
 - `Keeper::item('notes')` reads. It gives an **object** (or `null` when there is nothing yet) — `(array)` turns it back.
 - `Keeper::item('notes', $data)` writes `notes.json`.
+- Shared by several processes at once (workers, two terminals)? `Keeper::item('notes', fn($old) => …)` reads, changes and writes under one lock — see [Keep Data (CRUD)](../../engravings/crud.md).
 - Write `(object) $NOTES` so `notes.json` is always a JSON object, whatever the keys — even when the list is empty (`{}`). (`Keeper::item()` reads only when the second argument is left out; the Entity `keeper_item()` treats any empty value as a read.)
 
 Make sure `Keeper::begin()` / `Keeper::end()` are in place ([Sentinel](sentinel.md#keeper-needs-begin-and-end)).
