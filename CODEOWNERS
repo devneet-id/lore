@@ -1,4 +1,15 @@
-# The covenant is decided by the Magistrate; the mandates by their holders (mandate/).
+# Each path is owned by the chair of the mandate that keeps it (mandate/README.md#whose-ground).
+# When a mandate seats a second operator, its lines name the team @devneet-id/<mandate> instead.
+
+# Magistrate's chair
 /LAWS.md @AnwarAchilles
 /covenant/ @AnwarAchilles
 /mandate/ @AnwarAchilles
+/llms.txt @AnwarAchilles
+/CODEOWNERS @AnwarAchilles
+/chronicle/README.md @AnwarAchilles
+
+# Architect's chair
+/atlas/README.md @AnwarAchilles
+/atlas/organization.md @AnwarAchilles
+/realms/README.md @AnwarAchilles

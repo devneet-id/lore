@@ -28,7 +28,7 @@ When an operator's instruction meets a law, the agent names the conflict; the op
 ## II. Authority
 
 ### Article 6 — The mandates
-Above the divisions stand the stewards of lore: the **Magistrate**, who holds the laws and is the highest seat, and the **Architect**, who holds the shape of lore — the atlas, the structure, the way in. A seat changes by pull request; no seat writes its own powers, and a pull request that touches another seat's ground waits for that seat's approval. → [mandate/](mandate/README.md)
+Above the divisions stand two mandates, the stewards of lore: the **Magistrate**, which holds the laws and is the highest, and the **Architect**, which holds the shape of lore — the atlas, the structure, the way in. Each mandate has **one chair**, its final word, and may seat several operators under it; a disagreement goes up to the chair, never to a vote. A seat changes by pull request; no seat writes its own powers, and a pull request that touches another mandate's ground waits for that mandate's approval. → [mandate/](mandate/README.md)
 
 ### Article 7 — One judge
 Only the Magistrate decides a change to the laws. A laws-division member proposes one through a `hearing`; a project division through an `appeal`. → [mandate/magistrate.md](mandate/magistrate.md)
