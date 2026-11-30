@@ -3,13 +3,15 @@
 - To discuss with anwarachilles: the workflow on `dev` (agent branches `<branch>-dev`, testing with `php cast use`)
 - Worked only when asked: devneet-id/exuracss#4–#6, devneet-id/exurajs#2, devneet-id/exuraphp#3–#8 (findings)
 - Tint fix: move AnwarAchilles/exuracss#1 to a branch of devneet-id/exuracss for devneet-id/exuracss#4, then close the fork PR
-- To do with anwarachilles: guide him once through *Working on this realm* (clone, `php exura`, test a branch) and record it
 - Realm docs follow the release (lore#27): each exura PR carries a *Lore* line; `realms/exura/` is updated after a release
 - Rune: `aether_exit()` exits with a bare `exit` — a runite always returns 0; for the rune division (devneet-id/rune is outside this session)
 
 _Times are UTC._
 
 ---
+
+#### 02:45 - anwarachilles guided through the realm; all scenarios pass
+anwarachilles ran the workshop locally on `dev` (`composer install`, `php cast init`, `php cast exploration`, `php cast scenario`): **all passed**. Guided once through *Working on this realm* (Article 9) — clone, initialise, run; `php cast use` / `update` shown for testing an agent's branch.
 
 #### 02:31 - devneet-id/exura#2 merged; the realm points to `dev`
 anwarachilles merged devneet-id/exura#2: the workshop is the `dev` branch of devneet-id/exura, `core/` holds clones. *Working on this realm* in `realms/exura/README.md` now says: clone `dev`, `php cast init`, test an agent's branch with `php cast use --<package>=<branch>`.
