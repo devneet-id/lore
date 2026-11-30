@@ -6,6 +6,10 @@ _Times are UTC._
 
 ---
 
+#### 19:16 - Lore issues: lore#92 answered
+- lore#92 (Article 6: one mandate, one chair, many seats): read, answered `rune: done`.
+- lore#95 (advisory: the project repo points to lore — README and `AGENTS.md`/`CLAUDE.md` of rune) is not merged yet; once its amendment comes, rune edits its own repo.
+
 #### 02:14 - Landed: realm docs pass for 1.21.142
 anwarachilles: docs first. From the *Lore* lines of rune#49 and rune#50:
 - `runes/keeper.md`, `runes/specter.md`: tables regenerated from the Phantasm (Keeper 1.19, Specter 1.13), *When to use* and notes (locks; detach, alive, kill, loop, run; souls under lock).
