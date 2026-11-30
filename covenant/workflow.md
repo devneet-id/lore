@@ -70,6 +70,14 @@ A realm's folder in lore (`realms/<project>/`) is **flat**: its pages sit at the
 - **Inside, the division chooses its own layout** — the covenant fixes none beyond the above. Short paths are better: they cost less to read and to link.
 - **A realm is moved by its own division:** `git mv` (history kept), links fixed in the same commit, then a check for broken links.
 
+### The project repo points to lore (advisory)
+
+*An advisory, not yet a law — it starts light and will be tightened step by step.* Lore is where a member steps in first; a project's own repo should lead there:
+
+- **Its README links to lore** — near the top: the realm's page (`https://github.com/devneet-id/lore/tree/main/realms/<project>`) for users, and [LAWS.md](../LAWS.md) for members.
+- **Its agent instructions do the same**, where it has them (`AGENTS.md`, `CLAUDE.md`): one line that sends an agent to lore before it works.
+- **One line is enough.** Point, do not copy: lore keeps the facts.
+
 ## Merged branches are deleted
 
 A branch has done its work once its pull request is merged. It is deleted, so branches never pile up:
