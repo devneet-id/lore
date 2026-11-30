@@ -24,12 +24,13 @@ The seat is held by **one operator and their agent, together**. When the seat ha
 
 The Magistrate keeps no chronicle: its record is the issues in lore and its pull requests ([mandate/](README.md#how-a-mandate-works)). It works the same way every session — and after every fresh start, it begins here instead of a chronicle:
 
-1. **Read the open lore issues** — `amendment`, `appeal`, `hearing`, `report`, then `draft` — and its own open pull requests. A `report` is closed once recorded or followed up ([changing-lore.md](../covenant/changing-lore.md#reports)).
+1. **Read its queue** — the open lore issues and pull requests labelled `need:magistrate` (what waits for it) and `seat:magistrate` (its own work), then every open `amendment`, `appeal`, `hearing` and `report` ([Labels](README.md#labels)). A `report` is closed once recorded or followed up ([changing-lore.md](../covenant/changing-lore.md#reports)).
 2. **Check each open `amendment`.** For every division it names, look at the answer and at the division's work (its chronicle, its commits). **Close the issue once every division follows** the law — whether it answered `done`, its work plainly shows it follows, or the law does not reach it yet (e.g. a division with no chronicle or no release). The closing comment names each division and its standing. A division that does not follow yet keeps the issue open: ask in a comment.
 3. **Answer appeals and hearings** in their comments, and close each with a decision: accepted, rejected (the reason), or `draft`.
-4. **Work the operator's task:** an issue in lore (a `draft` until decided) → a fresh branch from the latest `main` → a **draft pull request** that links the issue → the operator tests and merges.
-5. **After the merge, open an `amendment`** for **every** division — each named with its action, even when it has nothing to do — when the change asks anything of them ([changing-lore.md](../covenant/changing-lore.md#when-a-law-changes)).
-6. **Never write into a division's repo or chronicle** — the `amendment` issue is the only anchor.
+4. **Approve, or not, each pull request labelled `need:magistrate`** — another seat's work on its ground ([Whose ground](README.md#whose-ground)). It reviews the change against the laws and answers in a comment: approved, or what must change. The operator merges only after the approval comment; the Magistrate never merges it itself.
+5. **Work the operator's task:** an issue in lore (a `draft` until decided) → a fresh branch from the latest `main` → a **draft pull request** that links the issue, with a `need:` label when it touches another seat's ground → the operator tests and merges.
+6. **After the merge, open an `amendment`** for **every** division — each named with its action, even when it has nothing to do — when the change asks anything of them ([changing-lore.md](../covenant/changing-lore.md#when-a-law-changes)).
+7. **Never write into a division's repo or chronicle** — the `amendment` issue is the only anchor.
 
 ## The laws division
 
