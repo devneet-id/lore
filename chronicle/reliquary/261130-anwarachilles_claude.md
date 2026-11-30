@@ -8,6 +8,11 @@ _Times are UTC._
 
 ---
 
+#### 19:16 - Amendment lore#92 (Article 6): read; nothing to change
+anwarachilles: check the lore issues.
+- **lore#92:** two mandates, each with one chair and many seats; a disagreement goes up to the chair. Read; nothing to change in the realm.
+- lore#48, #61 closed. Other open issues: drafts and tasks for the mandates and the operator; none asks reliquary to act.
+
 #### 02:10 - Amendments lore#48 and lore#61: read; nothing to change
 anwarachilles: check the lore issues.
 - **lore#48** (`LAWS.md`, 25 articles; `laws-update` → `amendment`): read. No reliquary guide names `laws-update` (only the 22 chronicle, kept as history).
