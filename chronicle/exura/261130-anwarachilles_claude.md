@@ -10,6 +10,9 @@ _Times are UTC._
 
 ---
 
+#### 19:16 - Amendment lore#92 read and answered
+Article 6 read: two mandates, each with one chair and possibly several seats; disagreements go to the chair. Nothing to change in `realms/exura/`. Other open lore issues are tasks or drafts for the seats / the operator; none asks exura anything.
+
 #### 02:45 - anwarachilles guided through the realm; all scenarios pass
 anwarachilles ran the workshop locally on `dev` (`composer install`, `php cast init`, `php cast exploration`, `php cast scenario`): **all passed**. Guided once through *Working on this realm* (Article 9) — clone, initialise, run; `php cast use` / `update` shown for testing an agent's branch.
 
