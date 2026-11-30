@@ -2,9 +2,9 @@
 
 The chronicle is the *time* axis: the **track record of operators and agents developing DEVNEET together**. Anyone who is about to do something — an operator or an agent — writes it here first and logs what happened as they work.
 
-**How to write it is a law: [covenant/chronicle.md](../covenant/chronicle.md)** — read it before your first entry. The project (realm) divisions write here; the laws division keeps its record as issues in [devneet-id/lore](https://github.com/devneet-id/lore/issues).
+**How to write it is a law: [covenant/chronicle.md](../covenant/chronicle.md)** — read it before your first entry. The project (realm) divisions write here; the laws division and the mandates keep their record as issues in [devneet-id/lore](https://github.com/devneet-id/lore/issues).
 
-It exists so that anyone joining later — a new member of the IT division, or a new AI agent — can read who did what, when, and why, and continue from there.
+It exists so that anyone joining later — a new operator or a new agent — can read who did what, when, and why, and continue from there.
 
 ## What it is not
 

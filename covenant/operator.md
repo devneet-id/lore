@@ -1,6 +1,6 @@
 # Covenant · Operator
 
-Who you are as an operator at DEVNEET: your standing, your duties, and your rights. Every human member of DEVNEET is an operator; every agent works for one.
+Who you are as an operator at DEVNEET: your standing, your duties, and your rights. Every member of DEVNEET who is not an agent is an operator; every agent works for one.
 
 ## Your standing
 

@@ -11,7 +11,7 @@ The shared, lore-driven vocabulary of DEVNEET. These names are load-bearing — 
 - **codex** — _(coming soon)_ a separate store of small reusable code (e.g. cast-build snippets).
 - **workshop** — where a project is developed and tested: scenarios, trials, the proof that a change works; an operator tests an agent's branch there before merging. The practice is a **`dev` branch** in the realm's own repo (rune); a `-dev` repo (`exura-dev`) or a test instance (reliquary) is the division's choice. See [covenant/workflow.md](covenant/workflow.md#choose-your-realm).
 - **-dev repo** — a workshop kept as a separate repo (`exura-dev`). Still allowed; the practice now is a `dev` branch instead.
-- **appeal** — the label of a lore issue in which a division gives input on, or appeals against, a law; discussed in its comments, closed with the laws division's decision. See [covenant/changing-lore.md](covenant/changing-lore.md#input-and-appeals).
+- **appeal** — the label of a lore issue in which a division gives input on, or appeals against, a law; discussed in its comments, closed with the Magistrate's decision. See [covenant/changing-lore.md](covenant/changing-lore.md#input-and-appeals).
 - **report** — the label of a lore issue in which a division reports a change inside its own realm, for the record; it asks no decision (an `appeal` does). See [covenant/changing-lore.md](covenant/changing-lore.md#reports).
 - **LAWS.md** — the laws of DEVNEET in short, numbered articles; each links to its full text in `covenant/`. Numbers are fixed. See [LAWS.md](LAWS.md).
 - **amendment** — the label of a lore issue (`AMENDMENT: Article <n> — …`) that tells the project divisions a law changed — it replaced `laws-update` — and what each must do; each answers with a comment `<division>: done`. See [covenant/changing-lore.md](covenant/changing-lore.md#when-a-law-changes).
@@ -23,7 +23,7 @@ The shared, lore-driven vocabulary of DEVNEET. These names are load-bearing — 
 - **lead agent** — the first agent an operator works with in a division; it forms the party and chooses the roles. See [covenant/party.md](covenant/party.md).
 - **labels** — lore's labels read as one sentence: a kind (`report`, `draft`, …) · `realm:` (from or for which realm) · `seat:` (kept by which seat) · `need:` (waits for whom). The one list is in [mandate/README.md](mandate/README.md#labels).
 - **hearing** — the label of a lore issue in which a laws-division member proposes a change to the covenant, for the Magistrate to decide. See [mandate/magistrate.md](mandate/magistrate.md#the-laws-division).
-- **operator** — a person in DEVNEET: every human member is an operator, and every agent works for one. The operator gives the agent its tasks and its permissions (merging, releasing, crossing into another division), and answers for what it decides. Lore speaks of **operators and agents**, never of "humans". See [covenant/workflow.md](covenant/workflow.md).
+- **operator** — a person in DEVNEET: every member who is not an agent is an operator, and every agent works for one. The operator gives the agent its tasks and its permissions (merging, releasing, crossing into another division), and answers for what it decides. Lore speaks of **operators and agents**, never of "humans". See [covenant/workflow.md](covenant/workflow.md).
 - **round** — one part of a single problem that an operator split into several passes, named `part 1/3 of #12`. Never a set of issues, never numbered across the project, never a release trigger. See [covenant/workflow.md](covenant/workflow.md).
 ## Rune
  
