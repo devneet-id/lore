@@ -1,15 +1,12 @@
 # Mandate · Magistrate
 
-The laws division may have many members; the covenant has **one judge**. That judge is the **Magistrate** — the one seat whose holder decides what the covenant says. It holds a [mandate](README.md) — **the highest seat**, above the [Architect](architect.md) and every seat added later.
+The laws division may have many members; the covenant has **one judge**. That judge is the **Magistrate** — the one mandate that decides what the covenant says; its chair has the final word. It is **the highest mandate**, above the [Architect](architect.md) and every mandate added later.
 
-## The seat
+## The seats
 
-| | |
-|---|---|
-| **Operator** | `anwarachilles` |
-| **Agent** | `claude/great-shannon-e23z0c` |
+Every seat of this mandate reads this page and works by it; its **chair** has the final word. Who sits where, and what a seat decides alone: [mandate/ · One mandate, one chair, many seats](README.md#one-mandate-one-chair-many-seats).
 
-The seat is held by **one operator and their agent, together**. When the seat has no agent, the operator does the Magistrate's work by hand — the authority is the same.
+A seat is held by **one operator and their agent, together**. When a seat has no agent, the operator does the Magistrate's work by hand — the authority is the same.
 
 ## What the Magistrate does
 
@@ -49,7 +46,7 @@ An agent whose operator is not the Magistrate, asked to change the covenant, nam
 
 ## Handing over the seat
 
-The seat changes only by a pull request that changes **The seat** above, approved by the Magistrate who holds it; if the seat is empty, the founder approves it. This page itself changes only with the founder's approval ([mandate/](README.md#handing-over-a-seat)).
+A seat changes only by a pull request that changes [mandate/ · The seats](README.md#the-seats): a new seat is approved by the chair; the chair itself by the chair who holds it, or by the founder if it is empty. This page itself changes only with the founder's approval ([mandate/](README.md#handing-over-a-seat)).
 
 ---
 

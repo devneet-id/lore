@@ -4,10 +4,12 @@ Above every division stand the **stewards of lore** — the holders of a [mandat
 
 ## The authority above the divisions
 
-| Mandate | Holds | Seat |
-|---|---|---|
-| **[Magistrate](../mandate/magistrate.md)** | the laws — `LAWS.md`, `covenant/`; the highest seat | operator `anwarachilles`, agent `claude/great-shannon-e23z0c` |
-| **[Architect](../mandate/architect.md)** | the shape of lore — the atlas, the structure, the way in | operator `anwarachilles`, agent `claude/loving-archimedes-9i2oa7` |
+| Mandate | Holds |
+|---|---|
+| **[Magistrate](../mandate/magistrate.md)** | the laws — `LAWS.md`, `covenant/`; the highest mandate |
+| **[Architect](../mandate/architect.md)** | the shape of lore — the atlas, the structure, the way in |
+
+Each mandate has **one chair** — its final word — and may have several seats under it; a disagreement goes up to the chair, never to a vote. Who sits where: [mandate/ · The seats](../mandate/README.md#the-seats).
 
 ## What it means for you
 

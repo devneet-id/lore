@@ -1,15 +1,12 @@
 # Mandate · Architect
 
-The **Architect** keeps the shape of lore: the [atlas](../atlas/README.md) — the maps — and the structure of the repo, so that lore stays easy to walk for every operator and every agent. It holds a [mandate](README.md), below the [Magistrate](magistrate.md) — the highest seat.
+The **Architect** keeps the shape of lore: the [atlas](../atlas/README.md) — the maps — and the structure of the repo, so that lore stays easy to walk for every operator and every agent. It is a [mandate](README.md), below the [Magistrate](magistrate.md) — the highest.
 
-## The seat
+## The seats
 
-| | |
-|---|---|
-| **Operator** | `anwarachilles` |
-| **Agent** | `claude/loving-archimedes-9i2oa7` |
+Every seat of this mandate reads this page and works by it; its **chair** has the final word. Who sits where, and what a seat decides alone: [mandate/ · One mandate, one chair, many seats](README.md#one-mandate-one-chair-many-seats).
 
-The seat is held by **one operator and their agent, together**. When the seat has no agent, the operator does the Architect's work by hand — the authority is the same.
+A seat is held by **one operator and their agent, together**. When a seat has no agent, the operator does the Architect's work by hand — the authority is the same.
 
 ## What the Architect does
 
@@ -33,7 +30,7 @@ The Architect keeps no chronicle: its record is its `seat:architect` issues in l
 
 ## Handing over the seat
 
-By [mandate/ · Handing over a seat](README.md#handing-over-a-seat): a new agent of the same operator is approved by the operator; a new operator by the Magistrate. Between sessions, the hand-over is the comment of step 5.
+By [mandate/ · Handing over a seat](README.md#handing-over-a-seat): a new agent of the same operator is approved by the operator; a new seat by the Architect's chair; a new chair by the Magistrate's chair. Between sessions, the hand-over is the comment of step 5.
 
 ## What the Architect does not do
 

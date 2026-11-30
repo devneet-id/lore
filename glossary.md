@@ -15,8 +15,10 @@ The shared, lore-driven vocabulary of DEVNEET. These names are load-bearing — 
 - **report** — the label of a lore issue in which a division reports a change inside its own realm, for the record; it asks no decision (an `appeal` does). See [covenant/changing-lore.md](covenant/changing-lore.md#reports).
 - **LAWS.md** — the laws of DEVNEET in short, numbered articles; each links to its full text in `covenant/`. Numbers are fixed. See [LAWS.md](LAWS.md).
 - **amendment** — the label of a lore issue (`AMENDMENT: Article <n> — …`) that tells the project divisions a law changed — it replaced `laws-update` — and what each must do; each answers with a comment `<division>: done`. See [covenant/changing-lore.md](covenant/changing-lore.md#when-a-law-changes).
-- **mandate** — an authority above the divisions, held by the stewards of lore: one operator, one agent per mandate. Two exist — Magistrate and Architect. Not a division, not a role. See [mandate/](mandate/README.md).
-- **Magistrate** — the mandate that decides the laws, and the highest seat: an operator and their agent (or the operator alone, by hand). See [mandate/magistrate.md](mandate/magistrate.md).
+- **mandate** — an authority above the divisions, held by the stewards of lore: one chair and any number of seats. Two exist — Magistrate and Architect. Not a division, not a role. See [mandate/](mandate/README.md).
+- **seat** — one operator with one active agent session, sitting in a mandate. See [mandate/](mandate/README.md#one-mandate-one-chair-many-seats).
+- **chair** — the one seat of a mandate that presides: its final word, the owner in `CODEOWNERS`. A disagreement goes up to it, never to a vote. See [mandate/](mandate/README.md#one-mandate-one-chair-many-seats).
+- **Magistrate** — the mandate that decides the laws, and the highest mandate; its chair has the final word. See [mandate/magistrate.md](mandate/magistrate.md).
 - **Architect** — the mandate that keeps the shape of lore — the atlas, the structure, the way in — below the Magistrate. See [mandate/architect.md](mandate/architect.md).
 - **party** — one operator's agents in one division, formed by the lead agent (or by the operator, as head, without one); each agent has a role. See [covenant/party.md](covenant/party.md).
 - **role** — an agent's share of a party's work, named `<division>:<role>` (`rune:coder`, `rune:documenter`, `rune:publisher`); divides the work, never the powers. See [covenant/party.md](covenant/party.md).
