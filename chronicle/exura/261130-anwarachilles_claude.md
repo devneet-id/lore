@@ -1,5 +1,7 @@
 (upcoming)
-- Waiting on anwarachilles: test and merge configure — devneet-id/exurajs#4 and devneet-id/exuraphp#10 merged; scenarios in devneet-id/exura-dev#7; then the release decision
+- Waiting on anwarachilles: devneet-id/exura#2 (workshop on `dev`, core/ = clones; carries exura-dev#7); then close exura-dev#7 and archive exura-dev; then the release decision (configure is on `1.x`)
+- To discuss with anwarachilles: the workflow on `dev` (agent branches `<branch>-dev`, testing with `php cast use`)
+- After #2: `realms/exura/README.md` *Working on this realm* points to `dev`
 - Worked only when asked: devneet-id/exuracss#4–#6, devneet-id/exurajs#2, devneet-id/exuraphp#3–#8 (findings)
 - Tint fix: move AnwarAchilles/exuracss#1 to a branch of devneet-id/exuracss for devneet-id/exuracss#4, then close the fork PR
 - To do with anwarachilles: guide him once through *Working on this realm* (clone, `php exura`, test a branch) and record it
@@ -9,6 +11,12 @@
 _Times are UTC._
 
 ---
+
+#### 02:26 - Workshop moved to exura's `dev` branch: devneet-id/exura#2
+**anwarachilles decided:** move the workshop to a `dev` branch (Article 21); `core/` filled by git clones of the package repos; the workflow on `dev` is discussed later.
+- `dev` on devneet-id/exura = exura-dev `main` with its full history (4a533fe).
+- devneet-id/exura#2 → `dev`: `php cast init` / `use --<package>=<branch>` / `update`; router and every `api/` read the clones' `dist/`; `exura` runite and `HANDOFF.md` removed; docs follow; carries exura-dev#7's three commits.
+- Checked: init clones on `1.x`; a bad branch exits 1; exurajs-mode 12/12, exuraphp-mode 11/11, exuraphp-routing 9/9.
 
 #### 02:10 - Amendments lore#48 and lore#61 read and answered
 anwarachilles: check the lore issues.
