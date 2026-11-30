@@ -1,7 +1,6 @@
 (upcoming)
-- Waiting on anwarachilles: devneet-id/exura#2 (workshop on `dev`, core/ = clones; carries exura-dev#7); then close exura-dev#7 and archive exura-dev; then the release decision (configure is on `1.x`)
+- Waiting on anwarachilles: close devneet-id/exura-dev#7 (carried by exura#2) and archive devneet-id/exura-dev; the release decision (configure is on `1.x`)
 - To discuss with anwarachilles: the workflow on `dev` (agent branches `<branch>-dev`, testing with `php cast use`)
-- After #2: `realms/exura/README.md` *Working on this realm* points to `dev`
 - Worked only when asked: devneet-id/exuracss#4–#6, devneet-id/exurajs#2, devneet-id/exuraphp#3–#8 (findings)
 - Tint fix: move AnwarAchilles/exuracss#1 to a branch of devneet-id/exuracss for devneet-id/exuracss#4, then close the fork PR
 - To do with anwarachilles: guide him once through *Working on this realm* (clone, `php exura`, test a branch) and record it
@@ -11,6 +10,9 @@
 _Times are UTC._
 
 ---
+
+#### 02:31 - devneet-id/exura#2 merged; the realm points to `dev`
+anwarachilles merged devneet-id/exura#2: the workshop is the `dev` branch of devneet-id/exura, `core/` holds clones. *Working on this realm* in `realms/exura/README.md` now says: clone `dev`, `php cast init`, test an agent's branch with `php cast use --<package>=<branch>`.
 
 #### 02:26 - Workshop moved to exura's `dev` branch: devneet-id/exura#2
 **anwarachilles decided:** move the workshop to a `dev` branch (Article 21); `core/` filled by git clones of the package repos; the workflow on `dev` is discussed later.
