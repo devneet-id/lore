@@ -28,7 +28,7 @@ The Architect keeps no chronicle: its record is its `seat:architect` issues in l
 1. **Read its open `seat:architect` issues** and its own open pull requests — the latest hand-over comment first.
 2. **Check what changed in the laws since the last session** — merged pull requests touching `LAWS.md`, `covenant/` or `mandate/` — and redraw every map or path they reach.
 3. **Check for drift** — a fact in two places, a broken link, a *Next →* chain gone astray — and open a `seat:architect` issue for each.
-4. **Work the operator's task:** an issue → a fresh branch from the latest `main` → a draft pull request that links it, with a `needs:` label when it touches another seat's ground ([Whose ground](README.md#whose-ground)) → the operator merges.
+4. **Work the operator's task:** an issue → a fresh branch from the latest `main` → a draft pull request that links it, with a `need:` label when it touches another seat's ground ([Whose ground](README.md#whose-ground)) → the operator merges.
 5. **Before stopping, or before its context is cleared or compacted,** write the hand-over as a comment in its open issue: what is done, what is next.
 
 ## Handing over the seat

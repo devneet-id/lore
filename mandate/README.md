@@ -25,21 +25,55 @@ Lore is kept by **one operator with two agents** — one agent per mandate:
 
 The one list of lore's labels, and their rule. Every other page links here.
 
-| Axis | Labels | Answers |
-|---|---|---|
-| **Seat** | `seat:magistrate`, `seat:architect` — one per seat; a new seat brings its own | whose queue |
-| **Kind** | `amendment`, `appeal`, `hearing`, `report`, `draft`, `task` — each defined where its law is ([changing-lore.md](../covenant/changing-lore.md), [magistrate.md](magistrate.md#the-laws-division)) | what it is |
-| **Approval** | `needs:magistrate`, `needs:architect` | whose approval a pull request waits for |
-| **Ground** | `realms` — kept for its old issues until a `division:*` axis replaces it | — |
+**The grammar.** A prefix is always a singular noun that names its axis. One label holds one value; several values take several labels, never a plural. The labels read as one sentence: a **`<kind>`** · for or from **`realm:<x>`** · kept by **`seat:<x>`** · that needs **`need:<x>`**.
 
-- **A seat label marks whose queue an issue is in, not who wrote it.** A hearing written by the Architect waits for the Magistrate: `hearing` + `seat:magistrate`. An `amendment` is `seat:magistrate`, which watches and closes it. Work the Architect must do is `seat:architect`.
+| Axis | Prefix | Labels | Per issue / PR | Colour |
+|---|---|---|---|---|
+| **Kind** | — | `amendment`, `appeal`, `hearing`, `report`, `draft`, `task` | exactly one, on an issue | `#5319E7` |
+| **Realm** | `realm:` | `realm:rune`, `realm:exura`, `realm:reliquary` — one per realm | zero or more | `#0E8A16` |
+| **Seat** | `seat:` | `seat:magistrate`, `seat:architect` — one per seat | at most one: its keeper | `#1D76DB` |
+| **Need** | `need:` | `need:magistrate`, `need:architect`, `need:operator` | zero or more | `#CBFB58` |
+| **Retired** | — | `realms` — kept for its old issues | — | `#BFBFBF` |
+
+- **Kind — what it is.** `amendment`, `appeal` and `report` are defined in [changing-lore.md](../covenant/changing-lore.md), `hearing` in [magistrate.md](magistrate.md#the-laws-division). The other two:
+  - **`draft`** — a plan of any seat, under discussion; it asks nothing of anyone yet. A draft of a law is decided by the Magistrate, any other draft by the operator of its seat. It leaves `draft` as a `task`, a `hearing`, or closed.
+  - **`task`** — work an operator decided, done by the seat or realm it names. It closes with the pull request that links it.
+- **`realm:` — the realm it comes from, or the division that must act.** An `amendment` carries one `realm:` per division it names; a `report` or an `appeal` carries the `realm:` it comes from.
+- **`seat:` — the seat that keeps or does the work.**
+- **`need:` — whose decision, approval or attention it waits for.** On an issue: that seat's attention or decision. On a pull request that touches another seat's ground ([Whose ground](#whose-ground)): it says so on its first line — `Need: Magistrate approval` — and **the operator merges it only after that seat's approval comment.** No `need:` label: no other seat's approval is needed. `need:operator` marks what only the operator decides — a merge, a release, a permission.
+- **A seat's queue** is `seat:<x>` (its own work) and `need:<x>` (what waits for it).
 - **One colour per axis**, so the axis shows at a glance.
-- **Approval axis — `needs:magistrate`, `needs:architect`.** A pull request that touches another seat's ground (see [Whose ground](#whose-ground)) says so on its first line — `Needs: Magistrate approval` — and carries the label. **The operator merges it only after that seat's approval comment.** No `needs:` label: no other seat's approval is needed.
 - **Rename, never delete.** A renamed label stays on every issue that had it; a deleted one is gone from them.
+
+| Case | Labels |
+|---|---|
+| A report from rune, asking the Magistrate's attention | `report` · `realm:rune` · `need:magistrate` |
+| An amendment for rune and exura | `amendment` · `seat:magistrate` · `realm:rune` · `realm:exura` |
+| A hearing by the Architect | `hearing` · `seat:architect` · `need:magistrate` |
+| An Architect finding for reliquary | `task` · `seat:architect` · `realm:reliquary` |
+| An Architect PR touching `llms.txt` | `need:magistrate` |
+
+**Descriptions**, as set on GitHub (at most 100 characters):
+
+| Label | Description |
+|---|---|
+| `seat:magistrate` | Kept by the Magistrate: the laws, amendments, the highest seat. |
+| `seat:architect` | Kept by the Architect: the atlas, the structure of lore, the way in. |
+| `need:magistrate` | Waits for the Magistrate's decision; on a PR, its approval comment before merge. |
+| `need:architect` | Waits for the Architect's decision; on a PR, its approval comment before merge. |
+| `need:operator` | Waits for the operator: a merge, a release, a permission. |
+| `realm:<x>` | From the <x> realm, or asks the <x> division to act. |
+| `amendment` | A law changed; each realm named acts and answers `<division>: done`. |
+| `appeal` | A division's input on, or appeal against, a law; closed with a decision. |
+| `hearing` | A proposed change to the laws, for the Magistrate to decide. |
+| `report` | A change inside one division, for the record; asks no decision. |
+| `draft` | A plan under discussion; asks nothing of anyone yet. |
+| `task` | Work an operator decided, for the seat or realm it names. |
+| `realms` | Retired: kept for old issues. |
 
 ## Whose ground
 
-The one map of which seat keeps which path. A pull request that touches a path of another seat carries that seat's `needs:` label ([Labels](#labels)).
+The one map of which seat keeps which path. A pull request that touches a path of another seat carries that seat's `need:` label ([Labels](#labels)).
 
 | Path | Seat |
 |---|---|
