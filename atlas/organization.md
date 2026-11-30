@@ -1,6 +1,6 @@
 # The Atlas · Organization
 
-*For members — operators and their agents.* The maps of how DEVNEET works: what lore holds, who works where, the life of an issue, how a law changes, the life of a seat, the repos of a realm, the flow of a division. Each box gets one line here; its full meaning lives where the link points: words in the [glossary](../glossary.md), rules in [LAWS.md](../LAWS.md) and the [covenant](../covenant/README.md), depth in the [realms](../realms/README.md), the log in the [chronicle](../chronicle/README.md).
+*For members — operators and their agents.* The maps of how DEVNEET works: what lore holds, who works where, the life of an issue, how a law changes, the life of a seat, the session of a seat, the repos of a realm, the flow of a division. Each box gets one line here; its full meaning lives where the link points: words in the [glossary](../glossary.md), rules in [LAWS.md](../LAWS.md) and the [covenant](../covenant/README.md), depth in the [realms](../realms/README.md), the log in the [chronicle](../chronicle/README.md).
 
 Not a member? These maps show the laws at work, and the laws do not bind you: the [realms map](README.md) is yours.
 
@@ -123,6 +123,33 @@ graph LR
 - **Same agent** — the next session reads the hand-over comment first, then its queue ([The Architect's workflow](../mandate/architect.md#the-architects-workflow), [The Magistrate's workflow](../mandate/magistrate.md#the-magistrates-workflow)).
 - **The Magistrate's own seat** is approved by the Magistrate who holds it — or by the founder, if it is empty.
 - **No time limit**: a seat is never declared empty for inactivity.
+
+## The session of a seat
+
+What a seat holder does in every session — and after every fresh start, when its memory is empty. A seat keeps no chronicle: its queue and its last hand-over are its memory ([The Magistrate's workflow](../mandate/magistrate.md#the-magistrates-workflow), [The Architect's workflow](../mandate/architect.md#the-architects-workflow)).
+
+```mermaid
+graph TD
+    START(["session starts<br/>memory may be empty"]) --> HO["read the last hand-over comment"]
+    HO --> Q["read its queue<br/>seat: and need: of this seat, its open PRs"]
+    Q --> OWN{"its own routine"}
+    OWN -->|Magistrate| MG["amendments: close when every realm follows<br/>appeals, hearings, reports: decide"]
+    OWN -->|Architect| AR["laws merged since last session: redraw the maps<br/>drift: a fact in two places, a broken link"]
+    MG --> T
+    AR --> T
+    T["the operator's task<br/>issue, fresh branch, draft PR"] --> G{"another seat's ground?"}
+    G -->|yes| N["that seat's need: on the PR<br/>wait for its approval comment"]
+    G -->|no| M
+    N --> M["need:operator<br/>the operator merges"]
+    M --> F{"more in the queue?"}
+    F -->|yes| Q
+    F -->|"no, or stopping, or compacting"| END["hand-over comment<br/>what is done, what is next"]
+```
+
+- **Start from the hand-over, never from memory.** A fresh session reads it first, then its queue: `seat:<x>` is its own work, `need:<x>` what waits for it ([labels](../mandate/README.md#labels)).
+- **Its own routine.** The Magistrate watches the laws reach every realm; the Architect follows the laws onto the maps and hunts drift.
+- **Findings become issues** in the right queue — never a quiet fix in the current pull request.
+- **End with the hand-over** — before stopping, and before its context is cleared or compacted ([Handing over a seat](../mandate/README.md#handing-over-a-seat)).
 
 ## Repos of a realm
 
