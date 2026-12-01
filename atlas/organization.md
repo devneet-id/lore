@@ -198,11 +198,13 @@ graph TD
     WSH -.->|or, the division's choice| OTH["-dev repo · test instance · local setup"]
 ```
 
-| Realm | Project | Workshop | `-skill` |
-|---|---|---|---|
-| rune | `rune` | `dev` branch of `rune` | `rune-skill` |
-| exura | `exura` · `exuraphp` · `exurajs` · `exuracss` | `exura-dev` repo | `exura-skill` |
-| reliquary | `reliquary` · relics (`relic-cli`, `relic-web`, …) | a clone with `--local`; the test fork for the federation | `reliquary-skill` |
+| Realm | Shape | Project | Workshop | `-skill` |
+|---|---|---|---|---|
+| rune | **single** — one repo | `rune` | `dev` branch of `rune` | `rune-skill` |
+| exura | **umbrella** — a home and its packages | `exura` · `exuraphp` · `exurajs` · `exuracss` | `dev` branch of `exura` | `exura-skill` |
+| reliquary | **standalone** — no release, no branches; its relics in their own repos | `reliquary` · relics (`relic-cli`, `relic-web`, …) | a clone with `--local`; the test fork for the federation | `reliquary-skill` |
+
+Each realm is one **hub** with its **branches** — the fractal of the [README](../README.md): `rune` alone; `exura`, the home of its three packages; `reliquary`, the registry of its relics. Where each realm's issues live is written in its README.
 
 ## The flow of a division
 
