@@ -60,15 +60,15 @@ A merged branch is deleted, on GitHub and in the operator's copy. → [workflow.
 An operator with several agents in a division forms a **party**: the lead agent chooses the roles (`<division>:<role>`). Roles divide the work, never the powers. → [party.md](covenant/party.md)
 
 ### Article 16 — Hand-overs and fresh starts
-A hand-over is a chronicle entry. An agent that starts again — a new session, a cleared or compacted context — begins with the latest chronicle. → [workflow.md](covenant/workflow.md#hand-overs-and-fresh-starts)
+A project division needs no hand-over: an agent that starts again — a new session, a cleared or compacted context — reads the issues assigned to it and their latest comments. A mandate hands over in a comment on its open issue, and starts again from it. → [workflow.md](covenant/workflow.md#hand-overs-and-fresh-starts)
 
 ## IV. Record
 
-### Article 17 — Chronicle
-Every member of a project division keeps their own daily chronicle file, writes on every event that matters, never more than one hour apart, in UTC. The laws division and the mandates keep their record as issues instead. → [chronicle.md](covenant/chronicle.md)
+### Article 17 — Issue memory
+Every project division keeps its memory as issues in its realm's hub repo: a comment on the issue in work at each event that matters. `chronicle/` is a read-only archive. The laws division and the mandates keep their record as issues in lore. → [chronicle.md](covenant/chronicle.md)
 
 ### Article 18 — Carry little
-Lore, the issues and the chronicle are an agent's memory. Each session reads only what it needs: the open lore issues, the latest chronicle day, the issue at hand. → [agent.md](covenant/agent.md#carry-little)
+Lore and the issues are an agent's memory. Each session reads only what it needs: the open `amendment` issues, the issues assigned to it, the issue at hand. → [agent.md](covenant/agent.md#carry-little)
 
 ## V. Release and realms
 

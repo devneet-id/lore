@@ -90,12 +90,11 @@ A pull request that is closed without a merge has its branch deleted by hand, on
 
 ## Hand-overs and fresh starts
 
-The chronicle is how work passes on — no other channel is needed:
+The issues are how work passes on — no other channel is needed:
 
-- **A hand-over is a chronicle entry.** An agent that passes work to another agent or role — or stops for the day — writes what it leaves, what is next, and for whom, in its entry and its `(upcoming)` ([chronicle.md](chronicle.md#when-to-write)).
-- **Before its context is cleared or compacted**, an agent writes that entry too.
-- **An agent that starts again** — a new session, a cleared or compacted context (in Claude Code, `/clear` or `/compact`; the same for any other kind of agent), or a new agent taking over — **looks first for the latest chronicle**: the latest day's files of its realm, their `(upcoming)` and newest entries. It starts from there, not from memory; then the open lore issues and the issue at hand ([agent.md](agent.md#carry-little)).
-- **A mandate keeps no chronicle:** its agent starts again from its open issues and pull requests in lore ([mandate/](../mandate/README.md)).
+- **A project division needs no hand-over.** Before stopping — or before its context is cleared or compacted — an agent comments on the issue in work: what is done, what is next ([chronicle.md](chronicle.md#when-to-comment)). Work passed to another agent or role changes its assignee.
+- **An agent that starts again** — a new session, a cleared or compacted context (in Claude Code, `/clear` or `/compact`; the same for any other kind of agent), or a new agent taking over — **reads the issues assigned to it and their latest comments**. It starts from there, not from memory; then the open `amendment` issues ([agent.md](agent.md#carry-little)).
+- **A mandate hands over** in a comment on its open issue, and starts again from it ([mandate/](../mandate/README.md#handing-over-a-seat)).
 
 ## Rounds: a technique for big problems
 

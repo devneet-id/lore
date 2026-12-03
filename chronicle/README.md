@@ -1,16 +1,9 @@
-# Chronicle — Track Record
+# Chronicle — Archive
 
-The chronicle is the *time* axis: the **track record of operators and agents developing DEVNEET together**. Anyone who is about to do something — an operator or an agent — writes it here first and logs what happened as they work.
+**A read-only archive.** Until 2026-12 the project divisions kept their track record here, day by day. Since then a division's memory is **issues in its realm's hub repo** — the law is [covenant/chronicle.md](../covenant/chronicle.md) (issue memory). Nothing new is written here.
 
-**How to write it is a law: [covenant/chronicle.md](../covenant/chronicle.md)** — read it before your first entry. The project (realm) divisions write here; the laws division and the mandates keep their record as issues in [devneet-id/lore](https://github.com/devneet-id/lore/issues).
-
-It exists so that anyone joining later — a new operator or a new agent — can read who did what, when, and why, and continue from there.
-
-## What it is not
-
-- **Not issues.** Tasks, plans and decisions about a change live in the issues of each project's repo (e.g. [devneet-id/rune](https://github.com/devneet-id/rune/issues)). The chronicle records the *work* on them and links to them (`devneet-id/rune#12`).
-- **Not documentation.** Polished docs live in [../realms/](../realms/); the map lives in [../atlas/](../atlas/). The chronicle is raw memory.
+Open it only to cross-check what was done before the change: `chronicle/<realm>/`, daily files since 2026-11-22, monthly before — search by issue number, never read it all.
 
 ---
 
-**Next →** open `chronicle/<realm>/` and read the latest day's files, operator and agent (daily since 2026-11-22; monthly before), newest on top — that is the current position. Then [take your work](../README.md#how-we-work).
+**Next →** [take your work](../README.md#how-we-work) — from your realm's hub issues.

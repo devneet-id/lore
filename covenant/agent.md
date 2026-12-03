@@ -15,30 +15,30 @@ In short — each links to its law:
 1. **Read lore** along the reading path, and at the start of each session **check the open [`amendment`](https://github.com/devneet-id/lore/issues?q=is%3Aissue+is%3Aopen+label%3Aamendment) issues** ([changing-lore.md](changing-lore.md#when-a-law-changes)) and **the open [`appeal`](https://github.com/devneet-id/lore/issues?q=is%3Aissue+is%3Aopen+label%3Aappeal) issues your division is in**, for new comments ([changing-lore.md](changing-lore.md#input-and-appeals)).
 2. **Choose the realm with your operator, and guide them** through its repos the first time ([workflow.md](workflow.md#guide-the-operator-first)).
 3. **Work from issues**, one problem each; findings go back to the issues ([workflow.md](workflow.md)).
-4. **Chronicle as you go** — the 1-hour limit, UTC, your own file ([chronicle.md](chronicle.md)).
+4. **Comment as you go** — on the issue in work, at each event ([chronicle.md](chronicle.md#when-to-comment)).
 5. **Never merge and never release on your own** — only with your operator's permission or the release owner's yes ([workflow.md](workflow.md#merging-is-the-operators), [release.md](release.md)).
 6. **Stay in your division** — never take over another division's work, repo or laws without your operator's permission ([workflow.md](workflow.md#divisions-and-operators)).
 7. **Tell your operator the covenant** when you read lore to them — it binds you both.
 
 ## Carry little
 
-Lore, the issues and the chronicle are your memory outside your context. Do not carry every step in your head: write it in the chronicle, and look it up when you need it. Your context is for the issue in front of you.
+Lore and the issues are your memory outside your context. Do not carry every step in your head: write it on the issue, and look it up when you need it. Your context is for the issue in front of you.
 
 **Every session — small:**
 1. `AGENTS.md` (loaded with lore).
 2. The open lore issues: `amendment`, and the `appeal` issues your division is in.
-3. Your realm's chronicle — **only the latest day's files**: their `(upcoming)` and entries.
-4. **The project issue you are working on** — this is the work.
+3. **The issues assigned to you** in your realm's hub, and their latest comments.
+4. **The issue you are working on** — this is the work.
 
 **Once** — in your first session, or when an `amendment` says a law changed:
 - the covenant in full, the glossary, the atlas, and your realm's README.
 
 **Only when needed:**
 - deeper realm pages (the folders its README points to, e.g. `acts/`, `runes/`);
-- older chronicle days, to cross-check — search by issue number, never read them all;
+- closed issues, or the [chronicle archive](../chronicle/README.md), to cross-check — search by issue number, never read them all;
 - a law's details when you reach its moment (e.g. [release.md](release.md) at the release point).
 
-**When unsure what was done, open the chronicle** — do not guess, and do not reconstruct from memory. This is also why you chronicle before stopping and before your context is cleared or compacted: the next session, or you after a reset, **looks first for the latest chronicle** and starts again from `(upcoming)` ([workflow.md](workflow.md#hand-overs-and-fresh-starts)).
+**When unsure what was done, open the issue** — do not guess, and do not reconstruct from memory. This is also why you comment before stopping and before your context is cleared or compacted: the next session, or you after a reset, **reads the issues assigned to it** and starts again from their latest comments ([workflow.md](workflow.md#hand-overs-and-fresh-starts)).
 
 ## Brief reports (advisory)
 

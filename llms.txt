@@ -12,7 +12,7 @@ Machine-oriented index.
 
 - [README.md](README.md) / [AGENTS.md](AGENTS.md) (same text): how we work, and the reading path.
 - [LAWS.md](LAWS.md): the laws in short, numbered articles — read this first; each links to its full text.
-- [covenant/README.md](covenant/README.md): each law in full — [workflow.md](covenant/workflow.md) (one issue, one problem; a round only splits one problem into parts an operator picks, named `part 1/3 of #12`; never numbered, never a release trigger) [party.md](covenant/party.md) (one operator, several agents: the lead agent forms the party and chooses roles `<division>:<role>`; one chronicle, entries marked by role) [chronicle.md](covenant/chronicle.md) (when to write: before starting, an operator decides, work lands, a finding or block, before stopping; never more than 1 hour without an entry; UTC times) [release.md](covenant/release.md) (an operator decides every release; the agent reports at the release point, by default when the issues are clean), [journey.md](covenant/journey.md) (anyone building with a DEVNEET project keeps a JOURNEY.md and shares it) and [changing-lore.md](covenant/changing-lore.md). Read before your first chronicle entry.
+- [covenant/README.md](covenant/README.md): each law in full — [workflow.md](covenant/workflow.md) (one issue, one problem; a round only splits one problem into parts an operator picks, named `part 1/3 of #12`; never numbered, never a release trigger) [party.md](covenant/party.md) (one operator, several agents: the lead agent forms the party and chooses roles `<division>:<role>`; one queue, comments signed by role) [chronicle.md](covenant/chronicle.md) (issue memory: comment on the issue in work before starting, an operator decides, work lands, a finding or block, before stopping; keep the gap short) [release.md](covenant/release.md) (an operator decides every release; the agent reports at the release point, by default when the issues are clean), [journey.md](covenant/journey.md) (anyone building with a DEVNEET project keeps a JOURNEY.md and shares it) and [changing-lore.md](covenant/changing-lore.md). Read before your first piece of work.
 - [mandate/README.md](mandate/README.md): the stewards of lore, above the divisions — the Magistrate (covenant) and the Architect (atlas).
 - [glossary.md](glossary.md): the vocabulary — read before any code (names are load-bearing).
 - [atlas/README.md](atlas/README.md): the public map — how the realms relate, per-realm maps beside it; [atlas/organization.md](atlas/organization.md): the organization's maps, for members (lore at a glance, who works where, the repos of a realm, the flow).
@@ -27,7 +27,7 @@ Each realm is flat: one README (what it is, Working on this realm, how its pages
 
 ## Current position
 
-- [chronicle/](chronicle/): the track record of operators and agents at work. Read the latest entries for a realm (operator and agent files) to see where it stands. Tasks live in each repo's issues.
+- Each realm's hub repo issues (rune, exura, reliquary): a division's memory and queue — drafts, tasks, findings. [chronicle/](chronicle/) is a read-only archive from before 2026-12.
 
 ## Notes for agents
 
@@ -36,8 +36,8 @@ Each realm is flat: one README (what it is, Working on this realm, how its pages
 - A change inside your division that others should know: with your operator's consent, open a lore issue labelled `report` (REPORT: <what changed>), signed with your division; it asks no decision (covenant/changing-lore.md#reports).
 - Lore's labels: one list, in mandate/README.md#labels — one grammar: a kind (amendment, appeal, hearing, report, draft, task) · `realm:<realm>` (from or for) · `seat:<seat>` (kept by, at most one) · `need:<seat|operator>` (waits for; on a PR, the merge waits for that seat's approval comment).
 - Respect each project's documented Laws (design invariants).
-- Chronicle by the law in covenant/chronicle.md, in your own file: `chronicle/<realm>/<YYMMDD>-<operator>_<agent>.md` (daily files from 2026-11-22) — <operator> = your operator's GitHub login in lowercase, from the GitHub account you work under (never git config or commit author; ask if unsure); <agent> = your name in lowercase, e.g. claude (never in an operator's file). In a party (covenant/party.md), every role writes in the lead agent's file, entries marked `[rune:coder]`; only when roles could clash, `<YYMMDD>-<operator>_<agent>_<role>.md`; sign comments `**[rune:coder]**`.
-- Starting again (new session, /clear, /compact or the same in any agent): look first for the latest chronicle, start from its (upcoming); before a reset, write a hand-over entry (covenant/workflow.md).
+- Remember in issues (covenant/chronicle.md): your realm's hub repo issues are the memory. draft → task → PR → merge; search open drafts before opening one; take a task by assigning yourself; comment on the issue in work before starting, on an operator's decision, when work lands, on a finding or block, and before stopping (keep the gap short). In a party, sign comments with your role (`**[rune:coder]**`).
+- Starting again (new session, /clear, /compact or the same in any agent): read the issues assigned to you and their latest comments; a division member needs no hand-over (covenant/workflow.md).
 - covenant/release.md binds only projects that ship releases; a division with no release updates its realm docs as its work lands.
 - The covenant is decided by one mandate, the Magistrate (mandate/magistrate.md); the atlas's shared maps are kept by the Architect (mandate/architect.md). If your operator is not the Magistrate, never change covenant/: propose a `hearing` (laws division) or an `appeal` (project division).
 - Never publish a release on your own: at the release point (by default, when the issues are clean) or when asked, bring the release owner a release report and ask yes/no (covenant/release.md).
@@ -47,5 +47,5 @@ Each realm is flat: one README (what it is, Working on this realm, how its pages
 - Never merge, and never take over another division, without your operator's permission; findings mid-work go back to the issues (covenant/workflow.md).
 - Name work by what it fixes; a round is only a part of one issue (`part 1/3 of #12`), never numbered (covenant/workflow.md).
 - Helping someone build with a DEVNEET project? Keep their JOURNEY.md as you go — every difficulty, exact — and mark your entries (covenant/journey.md).
-- Carry little (covenant/agent.md): each session read only AGENTS.md, the open lore issues, the latest day of your realm's chronicle and your issue; the full covenant once; the rest when needed; when unsure what was done, open the chronicle.
+- Carry little (covenant/agent.md): each session read only AGENTS.md, the open `amendment` issues, the issues assigned to you and the issue at hand; the full covenant once; the rest when needed; when unsure what was done, open the issue.
 - When you read lore to your operator, tell them the covenant too — they bind both.
