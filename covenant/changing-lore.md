@@ -4,14 +4,14 @@ Lore has two kinds of writers:
 
 - **The laws division** writes the covenant — the rules for how operators and agents of every division work (everything in [covenant/](README.md)). Its members propose changes through **hearings**; **the Magistrate alone decides** them ([mandate/magistrate.md](../mandate/magistrate.md)). It changes lore only through a branch and a **pull request**: the PR is the record of what changed and why, and the Magistrate approves it. It writes **no chronicle entries**: its tasks and drafts are **issues in [devneet-id/lore](https://github.com/devneet-id/lore/issues)** — a law not yet in force stays an open issue marked as a draft — and its pull requests link them. The chronicle belongs to the project divisions.
 - **The mandates** — the Magistrate and the Architect — keep lore itself the same way, by pull request, with issues as their record: the Magistrate the covenant, the Architect the atlas's shared maps and the structure of lore ([mandate/](../mandate/README.md)).
-- **Every other division** — its operators and agents — commits straight to `main`: chronicle entries, realm docs, its realm's atlas page, glossary. It **follows the covenant but does not edit it**; if a law is wrong or missing, it opens an issue in [devneet-id/lore](https://github.com/devneet-id/lore/issues) for the laws division.
+- **Every other division** — its operators and agents — commits straight to `main`: realm docs, its realm's atlas page, glossary. It **follows the covenant but does not edit it**; if a law is wrong or missing, it opens an issue in [devneet-id/lore](https://github.com/devneet-id/lore/issues) for the laws division.
 
 ## When a law changes
 
 A law that asks the project divisions to **do** something reaches them through one anchor: an issue in [devneet-id/lore](https://github.com/devneet-id/lore/issues?q=is%3Aissue+is%3Aopen+label%3Aamendment) with the label **`amendment`**. Lore is the one place every division already works in, so the notice waits there — the laws division never writes into another division's repo or chronicle.
 
 1. **The laws division opens it**, labelled `amendment` and one `realm:` per division it names ([labels](../mandate/README.md#labels)), titled `AMENDMENT: Article <n> — <what changed>` (the article of [LAWS.md](../LAWS.md) it changes), with: the pull request of the law, a short summary, and **each division that must act, with its action**.
-2. **Every agent of a project division checks it** at the start of each session, before its first chronicle entry: are there open `amendment` issues that name its division?
+2. **Every agent of a project division checks it** at the start of each session, before it starts work: are there open `amendment` issues that name its division?
 3. **It acts on it** like any task — it tells its operator, and does the work with the operator's consent.
 4. **It answers with one comment**, once the action is done: `<division>: done` and a link to the commit or pull request — e.g. `rune: done — devneet-id/lore@abc1234`.
 5. **It only comments.** It never edits the issue, changes its labels or closes it.

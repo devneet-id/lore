@@ -19,22 +19,16 @@ A role is named **`<division>:<role>`**, e.g. in the rune division:
 
 **A role divides the work, not the powers.** Every agent in a party is still bound by the whole covenant: none merges or releases without the operator ([workflow.md](workflow.md#merging-is-the-operators), [release.md](release.md)). Each stays in the ground its lead gave it.
 
-**Name the role** wherever an agent speaks: comments are signed `**[rune:coder]**`, chronicle entries carry `[rune:coder]` in their title.
+**Name the role** wherever an agent speaks: comments are signed `**[rune:coder]**`.
 
-## One chronicle
+## One queue
 
-A party keeps **one chronicle** — the lead agent's daily file, `<YYMMDD>-<operator>_<agent>.md` — and every role writes its entries there, marked with its role:
-
-```markdown
-#### 14:02 - [rune:coder] Fix the cast loader (devneet-id/rune#12)
-```
-
-**When the roles could clash** — several agents writing the same day's file at the same time — each role writes its own file instead: `<YYMMDD>-<operator>_<agent>_<role>.md` (e.g. `261122-anwarachilles_claude_coder.md`). The lead decides, and records it in its own file. See [chronicle.md](chronicle.md).
+A party works from **its realm's hub issues**, like any division member ([chronicle.md](chronicle.md)). Each role assigns itself the issues it takes — the assignee shows who holds what — and signs every comment with its role.
 
 ## Hand-overs
 
-Work passes from one role to another **through the chronicle**: the role that stops writes what it leaves and for whom; the role that starts reads it first ([workflow.md](workflow.md#hand-overs-and-fresh-starts)). Every agent in the party [carries little](agent.md#carry-little) — several agents are several contexts.
+Work passes from one role to another **through the issue**: the role that stops comments what it leaves and for whom, and changes the assignee; the role that starts reads it first ([workflow.md](workflow.md#hand-overs-and-fresh-starts)). Every agent in the party [carries little](agent.md#carry-little) — several agents are several contexts.
 
 ---
 
-**Next →** [chronicle.md](chronicle.md) — how to keep the chronicle.
+**Next →** [chronicle.md](chronicle.md) — issue memory.

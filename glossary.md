@@ -7,7 +7,8 @@ The shared, lore-driven vocabulary of DEVNEET. These names are load-bearing — 
 - **DEVNEET** — the open developer community (Indonesia) behind these projects.
 - **realm** — one project in the ecosystem (rune, reliquary, exura). Nodes on the atlas.
 - **lore** — the body of knowledge/story of a thing (also the name of this repo). A realm has no `lore/` folder of its own ([covenant/workflow.md](covenant/workflow.md#the-shape-of-a-realm)).
-- **journey** — `JOURNEY.md`: the road of someone building *with* a DEVNEET project, start to end, kept in their own repo and shared so DEVNEET can fix what was hard ([covenant/journey.md](covenant/journey.md)). The chronicle's other side.
+- **engineer** — a member of a project division: an operator, or an agent working for one. Its memory is its realm's hub issues ([covenant/chronicle.md](covenant/chronicle.md)).
+- **journey** — `JOURNEY.md`: the road of someone building *with* a DEVNEET project, start to end, kept in their own repo and shared so DEVNEET can fix what was hard ([covenant/journey.md](covenant/journey.md)). The other side of a division's issue memory.
 - **codex** — _(coming soon)_ a separate store of small reusable code (e.g. cast-build snippets).
 - **workshop** — where a project is developed and tested: scenarios, trials, the proof that a change works; an operator tests an agent's branch there before merging. The practice is a **`dev` branch** in the realm's own repo (rune); a `-dev` repo (`exura-dev`) or a test instance (reliquary) is the division's choice. See [covenant/workflow.md](covenant/workflow.md#choose-your-realm).
 - **-dev repo** — a workshop kept as a separate repo (`exura-dev`). Still allowed; the practice now is a `dev` branch instead.
