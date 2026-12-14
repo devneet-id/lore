@@ -32,10 +32,11 @@ Sentinel guards your runite. It unlocks the modes, writes runes into the runite 
 | `sentinel --runtime-install --from=local` | copies the PHP you are running now |
 | `sentinel --runtime-install=php@8.3` | another version; `--os=windows\|linux\|macos`, `--arch=x86_64\|aarch64` for another system (Windows: windows.php.net, sha256 checked; Linux/macOS: static-php, full version) |
 | `sentinel --runtime-url=<url> --name=node@22` | any runtime from a link (zip, tar.gz, tar.bz2, tar, single file); `--sha256=` to check it |
-| `sentinel --runtime-list` | the runtimes Rune knows (php), the ones in `@liberation/`, and the one in use (`liberation.json`) |
-| `sentinel --runtime-use=php@8.3.6` | makes a kept runtime the one in use |
-| `sentinel --runtime-remove=php@8.3.36` | removes a runtime; the newest kept version of it takes its place |
-| `sentinel --runtime-launcher` | writes `cast.bat` (Windows) or `cast.sh` that runs the runite with the PHP in use |
+| `sentinel --runtime-oath` | a fresh clone: takes every runtime `oath.json` asks for, a kept one or one fetched now (`php 8.3` is kept by any 8.3.x) |
+| `sentinel --runtime-list` | the runtimes Rune knows (php), the ones in `@liberation/`, the one in use (`bond.json`), and what the oath asks for that is not bound here |
+| `sentinel --runtime-use=php@8.3.6` | makes a kept runtime the one in use (the bond; the oath asks for it unless it already does) |
+| `sentinel --runtime-remove=php@8.3.36` | removes a runtime from this machine; the oath stays; the newest kept version that keeps the oath takes its place |
+| `sentinel --runtime-launcher` | writes `cast.bat` (Windows) or `cast.sh` that runs the runite with the PHP in use, its base `php.ini` (`-c`) and your `@liberation/php.d/` (`PHP_INI_SCAN_DIR`) |
 
 The `.gitignore` block, written again (not added twice) on every run; your own lines are kept:
 ```
