@@ -13,7 +13,6 @@ You came from the void, resonated with each rune, understood the flow, made rune
 - **Exura** — the simple toolkit for the web, grown after Crafter.
 - **Altar rebuilt with Exura.**
 - **More relics in [the reliquary](reliquary.md)** — one repo per example app (the Exura sites first), and forks that join the federation.
-- **Minister** settled (VOID pattern, a tested familiar).
 - **Awakening labels** aligned with the Acts of this lore.
 
 ## Yours

@@ -62,7 +62,7 @@ Every rune is made of these five files. → [Runes](runes/README.md)
 | **Drain** | Silence. | `Whisper::drain(fn, true)` — catch output instead of printing it. |
 | **Soul** | Memory that outlives a run. | Specter: `Specter::soul()` → `.echoes/<runite>/soul.json`. |
 | **Seer** | Eyes beyond the flow. | Specter watching a cast or a folder. |
-| **Familiar** | An AI spirit that answers. | Minister's config `.echoes/<runite>/familiar.json` (`url`, `token`, `model`). |
+| **Protocoler** | One who carries a message to another and brings the answer back. | Minister: plain PHP or another runite binds to the `.echoes/<runite>/` of a runite, calls its casts and reads its souls, one way (since 1.22.140; the familiar of earlier versions is gone). → [Minister](runes/minister.md) |
 
 ## Reading and guarding
 
@@ -98,7 +98,7 @@ A required spell is written in the cast `arg`, an optional one in its `echo`.
 | **BETA** | New and still settling. The default of a rune made by `runic-create`. |
 | **EXIST** | The opposite of VOID: whole, stable, safe to use. |
 
-A rune moves **VOID → BETA → EXIST**. There are only these three marks. DEVELOPMENT (still on Minister) and DEPRECATED (still named in the Grimoire header) are not marks — "development" means developing a *rune*.
+A rune moves **VOID → BETA → EXIST**. There are only these three marks. DEVELOPMENT and DEPRECATED (still named in the Grimoire header) are not marks — "development" means developing a *rune*.
 
 ### Arcane states — by the time of one step
 | State | From |

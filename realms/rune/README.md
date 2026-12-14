@@ -1,6 +1,6 @@
 # Rune
 
-**Repo:** `devneet-id/rune` · **Package:** `devneet/rune` · **Language:** PHP (8.1+) · **License:** MIT · **Current:** 1.21.142 (released 2026-11-22, *Beyond the Flow*)
+**Repo:** `devneet-id/rune` · **Package:** `devneet/rune` · **Language:** PHP (8.2+) · **License:** MIT · **Current:** 1.22.140 (released 2026-12-14, *The Liberation of Forte*)
 
 > A lore-driven, modular concept beneath PHP that responds to development rather than dictating it.
 

@@ -6,7 +6,7 @@ Aether is the flow that runs beneath everything. It is the first rune to awaken 
 
 | | |
 |---|---|
-| **Version** | `1.22` |
+| **Version** | `1.23` |
 | **Mark** | `VOID` |
 | **By** | Anwar Achilles |
 | **Introduced in** | Act 0 · The Void |
@@ -115,4 +115,4 @@ Globals — state that changes as the flow goes on.
 - Constants `AETHER_LOGS`, `AETHER_ECHOES_RUNE`, `AETHER_ECHOES_INFORMATION`, `AETHER_ECHOES_ARCANE(S)` are legacy (`AETHER_ECHOES_ARTEFACT` is gone) — Keeper owns the echoes now.
 
 ---
-*Generated from `Aether/Phantasm.php` (version 1.22). Read it live with `php cast grimoire --runic=Aether`.*
+*Generated from `Aether/Phantasm.php` (version 1.23). Read it live with `php cast grimoire --runic=Aether`.*

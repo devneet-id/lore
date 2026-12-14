@@ -57,7 +57,7 @@ Every part of the system is named for its **role in the world**, not with a gene
 3. **Runes live inside an engraving.** Global functions without namespaces are safe, because they run inside a runite that stands on its own (a CLI, a CRUD, a tool).
 4. **Lazy, no bootstrap.** A rune that is not called is not loaded; no container, no dependency injection, no Reflection at run time.
 5. **One package.** The origin runes stay together; growth happens through **Evolution** (runes of your own), not through an ecosystem of small packages.
-6. **Every rune has a clear role.** Chanter is the command line. **HTTP is not part of Rune**: HTTP API endpoints are the domain of exuraphp. Minister talks to a *familiar* as a client, never as a server.
+6. **Every rune has a clear role.** Chanter is the command line. **HTTP is not part of Rune**: HTTP API endpoints are the domain of exuraphp. Minister calls a runite from outside as a client — one way, by its casts — never as a server.
 
 ## Levels of work
 | Level | What | Examples |

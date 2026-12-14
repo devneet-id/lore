@@ -1,48 +1,56 @@
 # Minister
 
-> Ask a familiar on behalf of the runite.
+> Call a runite from plain PHP, or from another runite.
 
-A **familiar** is a spirit that answers. Minister carries your question to it and brings the answer back into the flow. Minister is still being shaped — its Phantasm mark is `DEVELOPMENT` today, which is not a real mark; it will move to one of the three [marks](../../glossary.md#marks-and-signs) (VOID, BETA, EXIST).
+A runite answers on its command line. **Minister** lets code outside it ask the same thing: a PHP script, a web page, a worker of your own, or another runite. It binds to the runite's memory, `.echoes/<runite>/`, calls its casts, and reads its souls. It is the **protocoler**: one way, it never writes into the target's `.echoes`.
 
-Minister reads its familiar through Keeper, so **Keeper must be engraved**.
+Minister needs no flow: plain PHP only loads the autoload and `\Rune\Minister\Manifest`.
 
-## The familiar
-A JSON file next to the runite's memory: `.echoes/<runite>/familiar.json`
-```json
-{"url": "https://your-familiar.example/ask", "token": "your-token", "model": "gemini"}
+## Before the first call
+Minister only calls the casts a runite lists in its `rune.json`. Write it once, and again when you add a cast:
+```bash
+php cast rune --resonance
 ```
-- `url` — where the question is sent. Required.
-- `token` — sent as `Authorization: Bearer <token>`.
-- `model` — sent with the question (default `gemini`).
 
-Minister does **not** talk to an AI provider directly. It sends one POST with a JSON body:
-```json
-{"model": "gemini", "text": "What is a rune?\nTASK: ANSWER AS LESS AND TO THE POINT"}
-```
-and reads the answer from the reply:
-```json
-{"data": {"response": "..."}}
-```
-So the familiar is a small service of yours (or your team's) that speaks this shape. Keep `familiar.json` out of git and out of relics — it holds a token.
-
-## In code
+## From plain PHP
+A runite named `cast`, with a cast `hello --name`, and a file `native.php` next to it:
 ```php
-Chanter::cast('ask --question', function() {
-  $answer = Minister::ask(Chanter::spell('question') ?: 'What is a rune?');
-  if ($answer !== false) Whisper::echo($answer . '{{nl}}');
-}, 'Ask the familiar.');
+<?php
+require __DIR__ . '/vendor/autoload.php';
+use Rune\Minister\Manifest as Minister;
+Minister::ether()::essence()::entity();
+
+Minister::echoes(__DIR__ . '/.echoes/cast');            // bind: the runite file, or false
+$answer = Minister::cast('hello --name="two words"');    // quoted parts stay whole
+echo $answer['code'] === 0 ? $answer['output'] : $answer['error'];
 ```
-Without a familiar:
 ```
-$ php cast ask
-[!] No spirit in your familiar to ask (engrave Keeper and fill familiar.json).
+$ php native.php
+hello two words
 ```
-With a familiar that answers:
+- `Minister::cast($chain, $timeout = 60)` gives `code`, `output`, `error`, `time` and `timeout`.
+- The output comes back plain: no colour (the runite runs with `NO_COLOR`), no screen clears, no footer.
+- A cast that runs too long is stopped (TERM, then KILL after 2 seconds) on Linux and Windows alike; `timeout` is then true.
+- A cast not in `rune.json` is refused.
+
+## Souls and items
+What the runite keeps can be read while it runs:
+```php
+Minister::soul('greeted');    // one soul (Specter::soul), or null
+Minister::soul();             // all of them
+Minister::item('cast');       // an item of its .echoes, read under a shared lock
+Minister::casts();            // the casts it offers
 ```
-$ php cast ask --question="What is a rune?"
-A rune is one power with one purpose. (gemini)
+
+## From another runite
+The same calls work inside a cast:
+```php
+Chanter::cast('ask-the-other', function() {
+  Minister::echoes(AETHER_REPO . '/.echoes/ember');
+  Whisper::echo(Minister::cast('sum --a=1 --b=2')['output'] . '{{nl}}');
+});
 ```
-- `Minister::ask($text)` — a string or an array of lines. Returns the answer, or `false`.
-- `Minister::say()` — every answer of this run, one per line.
+
+Try it whole in the scenario `call-a-runite-from-php` on the `dev` branch.
 
 → Reference: [runes/minister.md](../../runes/minister.md)

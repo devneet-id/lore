@@ -9,7 +9,7 @@ Until now Rune gave you its runes. In this Act you give Rune yours. Through the 
 
 ## I · Beyond the flow — the last origin runes
 1. [Specter](specter.md) — soul, seer, casts in another window, dev server
-2. [Minister](minister.md) — ask a familiar
+2. [Minister](minister.md) — call a runite from plain PHP, or from another runite
 
 ## II · Evolution — a rune of your own
 3. [Evolution](evolution.md) — what evolution mode is, and its one law
